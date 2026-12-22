@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="more_title">עוד</string>
+    <string name="settings_title">הגדרות</string>
+    <string name="about_title">אודות, פרטיות ומקורות</string>
+    <string name="performance_title">ביצועים</string>
+    <string name="hud_title">מצב HUD</string>
+    <string name="terminal_title">מסוף מומחים</string>
+    <string name="connection_title">אבחון חיבור</string>
+    <string name="more_vehicles_sub">פרופילים, מד מרחק, טיפולים, ייצוא</string>
+    <string name="more_connection_sub">כל שלב בחיבור, יומן שאפשר לשתף</string>
+    <string name="more_performance_sub">טיימר 0–100, מד G, כוח סוס, נורת העברת הילוך</string>
+    <string name="more_hud_sub">מהירות בתמונת ראי להשתקפות בשמשה</string>
+    <string name="more_terminal_sub">פקודות ELM327 גולמיות, למומחים</string>
+
+    <!-- Settings -->
+    <string name="set_language">שפה</string>
+    <string name="lang_system">ברירת המחדל של הטלפון</string>
+    <string name="lang_en">English</string>
+    <string name="lang_he">עברית</string>
+    <string name="set_units">יחידות</string>
+    <string name="units_imperial">אימפריאליות (mph, gal, °F)</string>
+    <string name="units_metric">מטריות (km/h, L, °C)</string>
+    <string name="set_currency">סימן מטבע</string>
+    <string name="set_adapter">מתאם</string>
+    <string name="set_host">כתובת IP של המתאם</string>
+    <string name="set_port">פורט</string>
+    <string name="set_try_known">אם זה נכשל, לנסות כתובות WiFi נפוצות אחרות של ELM327</string>
+    <string name="set_reset_adapter">איפוס לברירות המחדל של iCar2 (192.168.0.10:35000)</string>
+    <string name="set_simulator">מצב סימולטור</string>
+    <string name="set_simulator_sub">שימוש ברכב מדומה מובנה במקום במתאם. כל הנתונים מסומנים בבירור ונשמרים בפרופיל נפרד.</string>
+    <string name="set_sim_speed">מהירות הסימולציה</string>
+    <string name="set_auto_connect">התחברות אוטומטית כשהאפליקציה נפתחת</string>
+    <string name="set_screen_on">המסך נשאר דלוק כל עוד יש חיבור</string>
+    <string name="set_idle_alert">התראת סרק אחרי (שניות)</string>
+    <string name="set_shift_rpm">סל״ד לנורת העברת הילוך</string>
+    <string name="set_gauges">מדים בלוח המחוונים</string>
+    <string name="set_gauges_sub">הקישו כדי להציג או להסתיר, והשתמשו בחיצים כדי לשנות את הסדר.</string>
+    <string name="move_up">העברה למעלה</string>
+    <string name="move_down">העברה למטה</string>
+    <string name="set_privacy">פרטיות</string>
+    <string name="privacy_text">בלי פרסומות, בלי חשבונות, בלי ניתוח נתונים ובלי ענן. הכול נשאר בטלפון הזה. נתונים יוצאים מהטלפון רק כשאתם מייצאים או משתפים אותם בעצמכם. האפליקציה מתקשרת רק עם המתאם, ברשת ה-WiFi המקומית שלו.</string>
+
+    <!-- Connection diagnostics -->
+    <string name="conn_steps">שלבי החיבור</string>
+    <string name="conn_no_steps">עדיין לא היה ניסיון חיבור. הקישו על התחברות.</string>
+    <string name="conn_adapter">מתאם</string>
+    <string name="conn_adapter_reset">תשובה ל-ATZ</string>
+    <string name="conn_protocol">פרוטוקול</string>
+    <string name="conn_supported_pids">PIDs נתמכים</string>
+    <string name="conn_battery">מצבר (לפי המתאם)</string>
+    <string name="conn_endpoint">נקודת קצה</string>
+    <string name="conn_retry">לנסות שוב עכשיו</string>
+    <string name="conn_log">יומן המתאם</string>
+    <string name="conn_share_log">שיתוף היומן</string>
+    <string name="conn_log_empty">היומן ריק.</string>
+    <string name="conn_tips_title">טיפים ל-WiFi של iCar2</string>
+    <string name="conn_tips">1. חברו את המתאם והפעילו את ההצתה (אפשר גם עם מנוע פועל).\n2. בהגדרות ה-WiFi של Android התחברו לרשת V-LINK (או WiFiOBD). אם Android מציג \"אין אינטרנט\", אל תבחרו להישאר מחוברים: זה הופך את V-LINK לרשת הראשית של הטלפון ומנתק לכם את האינטרנט. פשוט סגרו את ההודעה.\n3. אם בחרתם בעבר \"להישאר מחוברים\": בהגדרות ה-WiFi בחרו \"שכח\" ל-V-LINK והתחברו אליה מחדש.\n4. כתובת ברירת המחדל היא 192.168.0.10, פורט 35000.\n5. סגרו אפליקציות OBD אחרות: המתאם מקבל רק חיבור אחד בכל פעם.</string>
+    <string name="conn_waiting_retry">ממתין לניסיון חוזר: %1$s</string>
+
+    <!-- Terminal -->
+    <string name="terminal_warning_title">לפני שמשתמשים במסוף</string>
+    <string name="terminal_warning">המסוף שולח כל מה שתקלידו ישירות למתאם ולרכב.\n\n• קריאה (למשל 0100, 010C, ATRV, ATI) בטוחה.\n• חלק מהפקודות כותבות לרכב: מחיקת קודים (04), בקרת רכיבים (08), ושירותי יצרן (כמו 14, 2E, 2F, 31, 3B). הן יכולות לשנות הגדרות או להפעיל רכיבים. האפליקציה מבקשת אישור נוסף לפני שליחתן ורושמת אותן ביומן הכתיבות.\n• הגדרות מתאם שגויות (ATH1, ATS1, ATE1) משבשות את הנתונים בזמן אמת; האפליקציה משחזרת אותן כשיוצאים מהמסוף.\n\nזה כלי אבחון. הוא לא יכול לתכנת מחדש את המנוע, ושום דבר כאן לא ישפר את צריכת הדלק.</string>
+    <string name="terminal_accept">הבנתי, פתחו את המסוף</string>
+    <string name="terminal_hint">פקודה, למשל ATRV או 010C</string>
+    <string name="send">שליחה</string>
+    <string name="terminal_write_title">הפקודה הזו כותבת לרכב</string>
+    <string name="terminal_write_body">\"%1$s\" משתמשת בשירות שיכול לשנות את מצב הרכב. שלחו אותה רק אם אתם יודעים בדיוק מה היא עושה ברכב הזה. היא תירשם ביומן הכתיבות.</string>
+    <string name="terminal_send_anyway">שליחה ורישום</string>
+
+    <!-- Performance -->
+    <string name="perf_disclaimer">לכבישים סגורים או למסלולי מרוץ בלבד. המספרים הם הערכות לפי מהירות ה-OBD (מתעדכנת כמה פעמים בשנייה) והחיישנים של הטלפון.</string>
+    <string name="zero_sixty">0–60 מייל/ש׳</string>
+    <string name="zero_hundred">0–100 קמ״ש</string>
+    <string name="timer_wait_stop">עצרו עצירה מלאה כדי לדרוך את הטיימר.</string>
+    <string name="timer_ready">מוכן. הטיימר יתחיל כשתזוזו.</string>
+    <string name="timer_running">רץ…</string>
+    <string name="timer_done">תוצאה (±0.3 s)</string>
+    <string name="reset">איפוס</string>
+    <string name="g_meter">מד G (טלפון)</string>
+    <string name="g_meter_hint">הציבו את הטלפון זקוף ופונה אליכם, ואז הקישו על איפוס כשהרכב עומד על משטח ישר.</string>
+    <string name="zero">איפוס</string>
+    <string name="peak">שיא</string>
+    <string name="horsepower">הספק משוער בגלגלים</string>
+    <string name="horsepower_need_weight">הגדירו את משקל הרכב בפרופיל שלו כדי להעריך הספק.</string>
+    <string name="horsepower_hint">מחושב מתאוצה × משקל, בתוספת הערכות של גרר וחיכוך גלגול. גס, ונמוך מהנתון בקטלוג (בגלל הפסדים במערכת ההנעה).</string>
+    <string name="shift_light">נורת העברת הילוך</string>
+    <string name="shift_now">העבירו הילוך</string>
+
+    <!-- HUD -->
+    <string name="hud_mirror">תמונת ראי לשמשה</string>
+    <string name="hud_exit">יציאה מ-HUD</string>
+    <string name="hud_mode_off">כבוי</string>
+    <string name="hud_mode_h">ימין–שמאל</string>
+    <string name="hud_mode_v">למעלה–למטה</string>
+
+    <!-- About -->
+    <string name="about_body">סורק OBD-II פרטי שעובד בלי אינטרנט, למתאמי WiFi מסוג ELM327 כמו Vgate iCar2.\n\nכברירת מחדל רק קורא. פעולת הכתיבה המובנית היחידה היא \"מחיקת קודים\", שתמיד מבקשת אישור קודם, שומרת עותק של הקודים ונרשמת ביומן. האפליקציה לא יכולה לשנות כיוון מנוע, מדי מרחק, אימובילייזרים או מערכות פליטה, ולא מבטיחה טריקים לחיסכון בדלק.</string>
+    <string name="about_sources">תיאורי קודים: טקסטים בשפה פשוטה שכתבנו בעצמנו לקודים כלליים נפוצים, ובנוסף כותרות באנגלית לקודים כלליים אחרים מתוך OBDex (CC0, נחלת הכלל). קודים ייחודיים ליצרן מסומנים כלא ידועים במקום לנחש.</string>
+    <string name="about_dtc_db">מאגר מובנה: %1$d קודים בשפה פשוטה, %2$d כותרות כלליות.</string>
+    <string name="version">גרסה %1$s</string>
+
+    <!-- Connection diagnostics: copy + in-app checklist -->
+    <string name="conn_copy_report">העתקת דוח</string>
+    <string name="conn_copied">הדוח הועתק. הדביקו אותו בצ׳אט.</string>
+    <string name="chk_title">רשימת בדיקה לחיבור ראשון</string>
+    <string name="chk_show">הצגת רשימת הבדיקה</string>
+    <string name="chk_hide">הסתרת רשימת הבדיקה</string>
+    <string name="chk_ignition">המתאם מחובר והסוויץ׳ במצב ON (נורות הלוח דולקות; ברכב עם כפתור התנעה: לחצו פעמיים בלי בלם). המנוע יכול לפעול.</string>
+    <string name="chk_wifi">הטלפון מחובר ל־WiFi של המתאם (V-LINK או WiFiOBD). אם Android מודיע שאין בה אינטרנט, אל תבחרו להישאר מחוברים: פשוט סגרו את ההודעה. האפליקציה מגיעה למתאם לבד, והנתונים הניידים ממשיכים לתת לכם אינטרנט.</string>
+    <string name="chk_samsung">בסמסונג: Wi-Fi › ⋮ › Wi-Fi חכם › “מעבר לנתונים ניידים” כבוי.</string>
+    <string name="chk_other_apps">אף אפליקציית OBD אחרת לא מחוברת למתאם (סגרו אותן).</string>
+    <string name="chk_sim_off">מצב סימולטור כבוי.</string>
+    <string name="chk_sim_on">מצב סימולטור פועל: המתאם לא בשימוש. כבו אותו בהגדרות.</string>
+    <string name="chk_connect">הקישו התחברות וחכו שכל השלבים למעלה יהפכו לירוקים (החיפוש הראשון יכול לקחת 10–20 שניות).</string>
+    <string name="chk_if_fails">שלב נשאר אדום? הקישו העתקת דוח והדביקו אותו בצ׳אט, וצלמו את המסך הזה.</string>
+
+    <!-- Connection steps: titles (by step id) -->
+    <string name="step_title_sim">סימולטור</string>
+    <string name="step_title_wifi">רשת ה־WiFi של המתאם</string>
+    <string name="step_title_tcp">פתיחת חיבור TCP ל־%1$s</string>
+    <string name="step_title_lost">חיבור</string>
+    <string name="step_title_atz">איפוס המתאם</string>
+    <string name="step_title_ate0">כיבוי הד (Echo)</string>
+    <string name="step_title_atl0">כיבוי מעברי שורה</string>
+    <string name="step_title_ats0">כיבוי רווחים</string>
+    <string name="step_title_ath0">כיבוי כותרות (Headers)</string>
+    <string name="step_title_atat1">תזמון מסתגל</string>
+    <string name="step_title_atsp0">בחירת פרוטוקול אוטומטית</string>
+    <string name="step_title_atrv">מתח המצבר</string>
+    <string name="step_title_search">חיבור לרכב (חיפוש פרוטוקול)</string>
+    <string name="step_title_protocol">הפרוטוקול שנמצא</string>
+    <string name="step_title_pids">נתונים נתמכים (PIDs)</string>
+    <string name="step_title_vin">מספר שלדה (VIN, Mode 09)</string>
+    <!-- Connection steps: app-generated results -->
+    <string name="step_resp_sim">רכב מדומה מובנה (בלי מתאם)</string>
+    <string name="step_resp_wifi_off">ה־WiFi כבוי</string>
+    <string name="step_resp_wifi_none">הטלפון לא מחובר לרשת WiFi</string>
+    <string name="step_resp_wifi_bound_ssid">מחובר לרשת “%1$s” (אין צורך באינטרנט)</string>
+    <string name="step_resp_wifi_bound">מחובר לרשת ה־WiFi הנוכחית (אין צורך באינטרנט)</string>
+    <string name="step_resp_tcp_ok">מחובר</string>
+    <string name="step_resp_lost">החיבור למתאם נותק</string>
+    <string name="step_resp_na">לא זמין</string>
+    <string name="step_resp_no_answer">(אין תשובה)</string>
+    <string name="step_resp_pids">%1$s נתמכים (%2$s בשימוש האפליקציה)</string>
+    <string name="step_resp_vin_none">לא זמין (רגיל ברכבים רבים לפני 2005)</string>
+    <!-- Connection steps: hints when a step fails -->
+    <string name="step_hint_wifi_off">הפעילו WiFi והתחברו לרשת של המתאם (V-LINK או WiFiOBD).</string>
+    <string name="step_hint_wifi_none">פתחו את הגדרות ה־WiFi והתחברו לרשת של המתאם (בדרך כלל V-LINK או WiFiOBD). אם Android מודיע שאין בה אינטרנט, אל תבחרו להישאר מחוברים; האפליקציה לא צריכה את זה.</string>
+    <string name="step_hint_tcp_configured">אף אחד לא ענה בכתובת שהוגדרה. ודאו שהמתאם מחובר לרכב ושהטלפון מחובר ל־WiFi שלו.</string>
+    <string name="step_hint_atz_no_answer">המתאם לא ענה. ודאו שהטלפון מחובר ל־WiFi של המתאם ושנורית המתאם דולקת.</string>
+    <string name="step_hint_atrv_low">זו קריאה של המתאם. מתאמים קוראים לרוב נמוך מהמצבר, וכשהמנוע כבוי זה רגיל.</string>
+    <string name="step_hint_search_no_answer">הרכב לא ענה. העבירו את הסוויץ׳ למצב ON (או התניעו) ונסו שוב.</string>
+    <string name="step_hint_search_bus_init">אתחול התקשורת נכשל. כבו את הסוויץ׳ והדליקו שוב, חכו 10 שניות ונסו שוב.</string>
+    <string name="step_hint_search_unexpected">תשובה לא צפויה מהמתאם (%1$s).</string>
+    <string name="step_duration_ms">%1$d אלפיות שנייה</string>
+    <!-- Why the app is waiting to retry -->
+    <string name="wait_vehicle_asleep">המתאם עונה אבל הרכב לא (הסוויץ׳ כבוי?). מנסים שוב כל 5 שניות.</string>
+    <string name="wait_step_failed">נכשל בשלב “%1$s”. מנסים שוב אוטומטית.</string>
+    <string name="wait_connection_lost">החיבור למתאם נותק. מתחברים מחדש אוטומטית.</string>
+    <string name="wait_error">שגיאה לא צפויה. מנסים שוב אוטומטית.</string>
+    <!-- OBD protocols -->
+    <string name="proto_AUTO">אוטומטי</string>
+    <string name="proto_J1850_PWM">SAE J1850 PWM (\u200F41.6 קילובוד)</string>
+    <string name="proto_J1850_VPW">SAE J1850 VPW (\u200F10.4 קילובוד)</string>
+    <string name="proto_ISO_9141_2">ISO 9141-2 (אתחול 5 בוד)</string>
+    <string name="proto_ISO_14230_4_KWP_5BAUD">ISO 14230-4 KWP (אתחול 5 בוד)</string>
+    <string name="proto_ISO_14230_4_KWP_FAST">ISO 14230-4 KWP (אתחול מהיר)</string>
+    <string name="proto_ISO_15765_4_CAN_11_500">ISO 15765-4 CAN (\u200F11 ביט, 500 קילובוד)</string>
+    <string name="proto_ISO_15765_4_CAN_29_500">ISO 15765-4 CAN (\u200F29 ביט, 500 קילובוד)</string>
+    <string name="proto_ISO_15765_4_CAN_11_250">ISO 15765-4 CAN (\u200F11 ביט, 250 קילובוד)</string>
+    <string name="proto_ISO_15765_4_CAN_29_250">ISO 15765-4 CAN (\u200F29 ביט, 250 קילובוד)</string>
+    <string name="proto_SAE_J1939">SAE J1939 CAN (\u200F29 ביט, 250 קילובוד)</string>
+    <string name="proto_USER1_CAN">User1 CAN (\u200F11 ביט, 125 קילובוד)</string>
+    <string name="proto_USER2_CAN">User2 CAN (\u200F11 ביט, 50 קילובוד)</string>
+    <!-- Default names -->
+    <string name="default_vehicle_name">הרכב שלי</string>
+    <string name="default_sim_vehicle_name">רכב מדומה</string>
+    <string name="default_sim_vehicle_model">הדגמה</string>
+    <string name="default_vin_vehicle_name">רכב %1$s</string>
+    <string name="unit_kg">ק״ג</string>
+    <string name="unit_lb">ליברות</string>
+</resources>

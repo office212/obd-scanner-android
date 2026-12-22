@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gauge_speed">מהירות</string>
+    <string name="gauge_rpm">סל״ד</string>
+    <string name="gauge_coolant">נוזל קירור</string>
+    <string name="gauge_instant">עכשיו</string>
+    <string name="gauge_trip_economy">נסיעה (נהיגה)</string>
+    <string name="gauge_fuel_level">מפלס דלק</string>
+    <string name="gauge_voltage">מצבר</string>
+    <string name="gauge_throttle">מצערת</string>
+    <string name="gauge_load">עומס מנוע</string>
+    <string name="gauge_intake">אוויר יניקה</string>
+    <string name="gauge_fuel_rate">זרימת דלק</string>
+    <string name="gauge_map">סעפת</string>
+
+    <string name="today">היום</string>
+    <string name="driving_economy">נהיגה</string>
+    <string name="idling">סרק</string>
+    <string name="true_total">סה״כ אמיתי</string>
+    <string name="driving_only_hint">נהיגה בלבד, כולל רמזורים ופקקים</string>
+    <string name="idle_long_stops_hint">עצירות ארוכות עם מנוע פועל</string>
+    <string name="total_hint">כל מה שהמנוע שרף</string>
+
+    <string name="this_trip">הנסיעה הזו</string>
+    <string name="trip_score">ציון נסיעה</string>
+    <string name="no_trip_yet">אין נסיעה פעילה</string>
+
+    <string name="level_coasting">גלישה · ניתוק דלק</string>
+    <string name="level_eco">חסכוני</string>
+    <string name="level_normal">רגיל</string>
+    <string name="level_heavy">כבד</string>
+    <string name="level_idle">סרק</string>
+
+    <string name="idle_alert_title">סרק %1$s</string>
+    <string name="idle_alert_body">%1$s (%2$s) נשרפו בעצירה הזו. אם תמתינו זמן מה ובטוח לעשות זאת, כיבוי המנוע חוסך דלק.</string>
+    <string name="long_stop_counted">העצירה הזו נספרת עכשיו כסרק, לא כנהיגה.</string>
+
+    <string name="cold_ready">המנוע קר. אפשר לצאת לדרך בנהיגה עדינה: חימום בסרק מבזבז דלק ומחמם את המנוע לאט.</string>
+    <string name="cold_go_easy">המנוע עדיין קר. סעו בעדינות, בלי סל״ד גבוה ובלי לחיצות חזקות על הגז עד שיתחמם.</string>
+    <string name="cold_now_warm">המנוע הגיע לטמפרטורת עבודה.</string>
+
+    <string name="harsh_accel">האצה חדה</string>
+    <string name="harsh_brake">בלימה חדה</string>
+    <string name="vin_found_title">זוהה רכב חדש</string>
+    <string name="vin_found_body">הרכב הזה מדווח VIN %1$s. קשרו אותו לפרופיל כדי שייבחר אוטומטית בפעם הבאה.</string>
+    <string name="vin_link_to">קישור אל %1$s</string>
+    <string name="vin_create_profile">יצירת פרופיל חדש</string>
+    <string name="not_now">לא עכשיו</string>
+    <string name="customize_gauges">התאמת מדים</string>
+    <string name="fuel_level_not_reported">הרכב הזה לא מדווח על מפלס הדלק. התראת דלק נמוך לא זמינה.</string>
+    <string name="link_recovering">הרכב הפסיק לענות. מתחברים אליו מחדש…</string>
+    <string name="link_lost_running_title">הקשר עם הרכב אבד</string>
+    <string name="link_lost_running">המתאם עדיין עונה אבל הרכב לא, ונראה שהמנוע פועל. מתחברים מחדש אוטומטית (ניסיון %1$d). הנסיעה שלכם נשמרת.</string>
+    <string name="link_unplug_hint">אם זה חוזר על עצמו, נתקו את המתאם ל־5 שניות וחברו אותו שוב.</string>
+    <string name="link_engine_off">המנוע כבוי. ממתינים להתנעה.</string>
+    <string name="voltage_adapter_reading">קריאה של המתאם, לרוב נמוכה מהמצבר</string>
+</resources>

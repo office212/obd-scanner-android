@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">סורק OBD</string>
+    <string name="back">חזרה</string>
+    <string name="save">שמירה</string>
+    <string name="cancel">ביטול</string>
+    <string name="delete">מחיקה</string>
+    <string name="edit">עריכה</string>
+    <string name="add">הוספה</string>
+    <string name="close">סגירה</string>
+    <string name="ok">אישור</string>
+    <string name="apply">החלה</string>
+    <string name="share">שיתוף</string>
+    <string name="export_csv">ייצוא CSV</string>
+    <string name="yes">כן</string>
+    <string name="no">לא</string>
+    <string name="not_available">לא זמין</string>
+    <string name="unknown">לא ידוע</string>
+
+    <!-- Units -->
+    <string name="unit_mph">מייל/ש׳</string>
+    <string name="unit_kmh">קמ״ש</string>
+    <string name="unit_mi">מייל</string>
+    <string name="unit_km">ק״מ</string>
+    <string name="unit_gal">גל׳</string>
+    <string name="unit_l">ל׳</string>
+    <string name="unit_mpg">מייל לגלון</string>
+    <string name="unit_l100">ל׳/100 ק״מ</string>
+    <string name="unit_gph">גל׳/שעה</string>
+    <string name="unit_lph">ל׳/שעה</string>
+    <string name="unit_f">\u200E°F</string>
+    <string name="unit_c">\u200E°C</string>
+    <string name="unit_rpm">סל״ד</string>
+    <string name="unit_v">V</string>
+    <string name="unit_pct">%</string>
+    <string name="unit_kpa">kPa</string>
+    <string name="unit_hp">כ״ס</string>
+    <string name="unit_s">שנ׳</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">בזמן אמת</string>
+    <string name="nav_trips">נסיעות</string>
+    <string name="nav_fuel">דלק</string>
+    <string name="nav_diagnostics">אבחון</string>
+    <string name="nav_more">עוד</string>
+
+    <!-- Simulator -->
+    <string name="simulated_banner">נתונים מדומים · לא מרכב אמיתי</string>
+    <string name="simulated_label">מדומה</string>
+
+    <!-- Connection -->
+    <string name="conn_idle">לא מחובר</string>
+    <string name="conn_connecting">מתחבר…</string>
+    <string name="conn_connected">מחובר</string>
+    <string name="conn_waiting_vehicle">ממתין לרכב (ההצתה פועלת?)</string>
+    <string name="conn_reconnecting">מתחבר מחדש…</string>
+    <string name="connect">התחברות</string>
+    <string name="disconnect">ניתוק</string>
+    <string name="connect_adapter_title">התחברו למתאם</string>
+    <string name="connect_adapter_body">חברו את המתאם לרכב, הפעילו את ההצתה והתחברו לרשת ה-WiFi שלו (בדרך כלל V-LINK או WiFiOBD) בהגדרות Android. אין צורך באינטרנט.</string>
+    <string name="open_wifi_settings">פתיחת הגדרות WiFi</string>
+    <string name="use_simulator">נסו את הסימולטור</string>
+    <string name="connection_details">פרטי החיבור</string>
+    <string name="not_connected_action">התחברו לרכב כדי להשתמש בזה.</string>
+
+    <!-- Notifications -->
+    <string name="notif_connecting">מתחבר למתאם…</string>
+    <string name="notif_connected">מחובר לרכב</string>
+    <string name="notif_recording_trip">מקליט נסיעה</string>
+    <string name="notif_waiting_vehicle">ממתין שהרכב יתעורר</string>
+    <string name="notif_reconnecting">החיבור אבד, מנסה שוב</string>
+    <string name="channel_status">מצב החיבור</string>
+    <string name="channel_alerts">התראות מנוע</string>
+    <string name="alerts_title">התראת מנוע</string>
+
+    <!-- Guardian alerts: one clear sentence each -->
+    <string name="alert_coolant_hot">המנוע חם מדי (%1$s). הורידו את הרגל מהגז ועקבו אחרי מד הטמפרטורה.</string>
+    <string name="alert_coolant_critical">המנוע מתחמם יתר על המידה (%1$s). עצרו בצד בבטחה וכבו את המנוע.</string>
+    <string name="alert_not_charging">המצבר לא נטען (%1$s כשהמנוע פועל). בדקו את האלטרנטור בהקדם.</string>
+    <string name="alert_overcharging">מתח הטעינה גבוה מדי (%1$s). בדקו את מערכת הטעינה.</string>
+    <string name="alert_battery_low">המצבר חלש (%1$s). התניעו את המנוע או טענו את המצבר.</string>
+    <string name="alert_fuel_low">מעט דלק (%1$s).</string>
+    <string name="alert_fuel_low_range">מעט דלק (%1$s), נשארו כ-%2$s.</string>
+    <string name="alert_coolant_hot_short">המנוע חם מדי. הורידו את הרגל מהגז ועקבו אחרי הטמפרטורה.</string>
+    <string name="alert_coolant_critical_short">המנוע מתחמם יתר על המידה. עצרו בצד בבטחה וכבו את המנוע.</string>
+    <string name="alert_not_charging_short">המצבר לא נטען. בדקו את האלטרנטור.</string>
+    <string name="alert_overcharging_short">מתח הטעינה גבוה מדי.</string>
+    <string name="alert_battery_low_short">מתח המצבר נמוך.</string>
+    <string name="alert_fuel_low_short">מעט דלק.</string>
+
+    <!-- Fuel method honesty -->
+    <string name="method_maf">הערכה לפי זרימת האוויר (MAF)</string>
+    <string name="method_speed_density">הערכה לפי לחץ הסעפת (אין חיישן MAF)</string>
+    <string name="method_fuel_rate">מדווח על ידי מחשב המנוע</string>
+    <string name="method_none">אי אפשר להעריך את צריכת הדלק ברכב הזה</string>
+    <string name="estimate_uncalibrated">הערכה, עדיין ללא כיול. רשמו שני תדלוקים מלאים כדי לכייל.</string>
+    <string name="estimate_calibrated">מכויל לפי התדלוקים שלכם</string>
+
+    <!-- Plain statements about how certain fuel numbers are -->
+    <string name="method_maf_uncal" formatted="false">הערכה לפי זרימת האוויר (MAF). עלולה לסטות בכ־5–10% עד שכיול לפי שני תדלוקים מלאים יתקן אותה.</string>
+    <string name="method_sd_uncal" formatted="false">לרכב הזה אין חיישן זרימת אוויר (MAF), ולכן הדלק מוערך לפי לחץ סעפת היניקה. צפו לסטייה של כ־±15% עד שכיול לפי שני תדלוקים מלאים יתקן אותה.</string>
+    <string name="method_sd_cal">הערכה לפי לחץ סעפת היניקה (אין חיישן MAF), מכוילת לפי התדלוקים שלכם.</string>
+    <string name="method_maf_cal">הערכה לפי זרימת האוויר (MAF), מכוילת לפי התדלוקים שלכם.</string>
+    <string name="approx_note">≈ פירושו הערכה שעדיין לא כוילה. רשמו שני תדלוקים מלאים כדי לכייל.</string>
+    <string name="conn_away">המתאם מחוץ לטווח</string>
+    <string name="conn_away_body">רשת ה־WiFi של המתאם (V-LINK) כבר לא זמינה, אז הנסיעה הסתיימה והיא נשמרה. האפליקציה תתחבר מחדש לבד כש־V-LINK יחזור, או כשתקישו התחברות.</string>
+    <string name="notif_reconnecting_drive">מתחברים מחדש לרכב · הנסיעה נשמרת</string>
+</resources>

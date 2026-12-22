@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="trips_title">Trips</string>
+    <string name="day">Day</string>
+    <string name="week">Week</string>
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+    <string name="no_trips_day">No trips recorded on this day.</string>
+    <string name="no_trips_week">No trips recorded this week.</string>
+    <string name="trip">Trip</string>
+    <string name="idle_stop">Idling stop</string>
+    <string name="stationary_run">Engine ran without driving</string>
+    <string name="engine_off_after">engine switched off</string>
+    <string name="short_stops_count">%1$d short stops (lights, traffic)</string>
+    <string name="trip_detail">Trip details</string>
+    <string name="distance">Distance</string>
+    <string name="duration">Duration</string>
+    <string name="avg_speed">Average speed</string>
+    <string name="max_speed">Top speed</string>
+    <string name="driving_fuel">Driving fuel</string>
+    <string name="short_stops">Short stops</string>
+    <string name="short_stops_value">%1$d · %2$s · %3$s</string>
+    <string name="idle_before">Idling before</string>
+    <string name="idle_after">Idling after</string>
+    <string name="cost">Cost</string>
+    <string name="score">Score</string>
+    <string name="harsh_events">Harsh accel / braking</string>
+    <string name="fuel_method">Fuel method</string>
+    <string name="trip_ended_by">Ended by</string>
+    <string name="end_long_stop">Long stop</string>
+    <string name="end_engine_off">Engine off</string>
+    <string name="end_data_gap">Connection gap</string>
+    <string name="end_session">Disconnected</string>
+    <string name="route">Route</string>
+    <string name="no_route">No GPS track for this trip (location permission off, or no fix).</string>
+    <string name="route_legend">Green start · red end · amber idling stops</string>
+    <string name="delete_trip">Delete trip</string>
+    <string name="week_driving_vs_idle">Fuel per day: driving vs idling</string>
+    <string name="export_trips_title">Export trips</string>
+    <string name="none">None</string>
+    <string name="data_gaps">Without data</string>
+    <string name="data_gaps_value">%1$d drop(s), %2$s (not counted in distance or fuel)</string>
+    <string name="data_gap_short">includes %1$s without data</string>
+</resources>

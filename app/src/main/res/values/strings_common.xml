@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OBD Scanner</string>
+    <string name="back">Back</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="add">Add</string>
+    <string name="close">Close</string>
+    <string name="ok">OK</string>
+    <string name="apply">Apply</string>
+    <string name="share">Share</string>
+    <string name="export_csv">Export CSV</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="not_available">Not available</string>
+    <string name="unknown">Unknown</string>
+
+    <!-- Units -->
+    <string name="unit_mph">mph</string>
+    <string name="unit_kmh">km/h</string>
+    <string name="unit_mi">mi</string>
+    <string name="unit_km">km</string>
+    <string name="unit_gal">gal</string>
+    <string name="unit_l">L</string>
+    <string name="unit_mpg">MPG</string>
+    <string name="unit_l100">L/100 km</string>
+    <string name="unit_gph">gal/h</string>
+    <string name="unit_lph">L/h</string>
+    <string name="unit_f">°F</string>
+    <string name="unit_c">°C</string>
+    <string name="unit_rpm">rpm</string>
+    <string name="unit_v">V</string>
+    <string name="unit_pct">%</string>
+    <string name="unit_kpa">kPa</string>
+    <string name="unit_hp">hp</string>
+    <string name="unit_s">s</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Live</string>
+    <string name="nav_trips">Trips</string>
+    <string name="nav_fuel">Fuel</string>
+    <string name="nav_diagnostics">Diagnose</string>
+    <string name="nav_more">More</string>
+
+    <!-- Simulator -->
+    <string name="simulated_banner">SIMULATED DATA · not from a real car</string>
+    <string name="simulated_label">Simulated</string>
+
+    <!-- Connection -->
+    <string name="conn_idle">Not connected</string>
+    <string name="conn_connecting">Connecting…</string>
+    <string name="conn_connected">Connected</string>
+    <string name="conn_waiting_vehicle">Waiting for the car (ignition on?)</string>
+    <string name="conn_reconnecting">Reconnecting…</string>
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="connect_adapter_title">Connect to your adapter</string>
+    <string name="connect_adapter_body">Plug the adapter into the car, turn the ignition on, and join its WiFi network (usually V-LINK or WiFiOBD) in Android settings. No internet is needed.</string>
+    <string name="open_wifi_settings">Open WiFi settings</string>
+    <string name="use_simulator">Try the simulator</string>
+    <string name="connection_details">Connection details</string>
+    <string name="not_connected_action">Connect to the car to use this.</string>
+
+    <!-- Notifications -->
+    <string name="notif_connecting">Connecting to adapter…</string>
+    <string name="notif_connected">Connected to the car</string>
+    <string name="notif_recording_trip">Recording trip</string>
+    <string name="notif_waiting_vehicle">Waiting for the car to wake up</string>
+    <string name="notif_reconnecting">Connection lost, retrying</string>
+    <string name="channel_status">Connection status</string>
+    <string name="channel_alerts">Engine alerts</string>
+    <string name="alerts_title">Engine alert</string>
+
+    <!-- Guardian alerts: one clear sentence each -->
+    <string name="alert_coolant_hot">Engine is running hot (%1$s). Ease off and watch the temperature gauge.</string>
+    <string name="alert_coolant_critical">Engine is overheating (%1$s). Pull over safely and switch off.</string>
+    <string name="alert_not_charging">Battery is not being charged (%1$s with engine running). Have the alternator checked soon.</string>
+    <string name="alert_overcharging">Charging voltage is too high (%1$s). Have the charging system checked.</string>
+    <string name="alert_battery_low">Battery is low (%1$s). Start the engine or charge the battery.</string>
+    <string name="alert_fuel_low">Fuel is low (%1$s).</string>
+    <string name="alert_fuel_low_range">Fuel is low (%1$s), about %2$s left.</string>
+    <string name="alert_coolant_hot_short">Engine is running hot. Ease off and watch the temperature.</string>
+    <string name="alert_coolant_critical_short">Engine is overheating. Pull over safely and switch off.</string>
+    <string name="alert_not_charging_short">Battery is not being charged. Have the alternator checked.</string>
+    <string name="alert_overcharging_short">Charging voltage is too high.</string>
+    <string name="alert_battery_low_short">Battery voltage is low.</string>
+    <string name="alert_fuel_low_short">Fuel is low.</string>
+
+    <!-- Fuel method honesty -->
+    <string name="method_maf">Estimated from airflow (MAF)</string>
+    <string name="method_speed_density">Estimated from manifold pressure (no MAF sensor)</string>
+    <string name="method_fuel_rate">Reported by the engine computer</string>
+    <string name="method_none">Fuel cannot be estimated on this car</string>
+    <string name="estimate_uncalibrated">Estimate, not calibrated yet. Log two full fill-ups to calibrate.</string>
+    <string name="estimate_calibrated">Calibrated against your fill-ups</string>
+
+    <!-- Plain statements about how certain fuel numbers are -->
+    <string name="method_maf_uncal" formatted="false">Estimated from airflow (MAF). Can be off by about 5–10% until two full fill-ups calibrate it.</string>
+    <string name="method_sd_uncal" formatted="false">This car has no airflow (MAF) sensor, so fuel is estimated from manifold pressure. Expect roughly ±15% error until two full fill-ups calibrate it.</string>
+    <string name="method_sd_cal">Estimated from manifold pressure (no MAF sensor), calibrated against your fill-ups.</string>
+    <string name="method_maf_cal">Estimated from airflow (MAF), calibrated against your fill-ups.</string>
+    <string name="approx_note">≈ means estimated and not calibrated yet. Log two full fill-ups to calibrate.</string>
+    <string name="conn_away">Adapter out of range</string>
+    <string name="conn_away_body">The adapter\'s WiFi (V-LINK) is gone, so the drive is over and its trip was saved. The app reconnects by itself when V-LINK is back, or when you tap Connect.</string>
+    <string name="notif_reconnecting_drive">Reconnecting to the car · trip kept</string>
+</resources>

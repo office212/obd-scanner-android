@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gauge_speed">Speed</string>
+    <string name="gauge_rpm">RPM</string>
+    <string name="gauge_coolant">Coolant</string>
+    <string name="gauge_instant">Now</string>
+    <string name="gauge_trip_economy">Trip (driving)</string>
+    <string name="gauge_fuel_level">Fuel level</string>
+    <string name="gauge_voltage">Battery</string>
+    <string name="gauge_throttle">Throttle</string>
+    <string name="gauge_load">Engine load</string>
+    <string name="gauge_intake">Intake air</string>
+    <string name="gauge_fuel_rate">Fuel flow</string>
+    <string name="gauge_map">Manifold</string>
+
+    <string name="today">Today</string>
+    <string name="driving_economy">Driving</string>
+    <string name="idling">Idling</string>
+    <string name="true_total">True total</string>
+    <string name="driving_only_hint">Driving only, traffic lights and jams included</string>
+    <string name="idle_long_stops_hint">Long stops with the engine on</string>
+    <string name="total_hint">Everything the engine burned</string>
+
+    <string name="this_trip">This trip</string>
+    <string name="trip_score">Trip score</string>
+    <string name="no_trip_yet">No trip in progress</string>
+
+    <string name="level_coasting">Coasting · fuel cut</string>
+    <string name="level_eco">Efficient</string>
+    <string name="level_normal">Normal</string>
+    <string name="level_heavy">Heavy</string>
+    <string name="level_idle">Idling</string>
+
+    <string name="idle_alert_title">Idling %1$s</string>
+    <string name="idle_alert_body">%1$s (%2$s) burned in this stop. If you will wait a while and it is safe, switching off saves fuel.</string>
+    <string name="long_stop_counted">This stop now counts as idling, not driving.</string>
+
+    <string name="cold_ready">Engine is cold. It is ready for gentle driving: idling to warm up wastes fuel and warms the engine slowly.</string>
+    <string name="cold_go_easy">Engine still cold. Go easy on revs and throttle until it warms up.</string>
+    <string name="cold_now_warm">Engine is at operating temperature.</string>
+
+    <string name="harsh_accel">Harsh acceleration</string>
+    <string name="harsh_brake">Harsh braking</string>
+    <string name="vin_found_title">New car detected</string>
+    <string name="vin_found_body">This car reports VIN %1$s. Link it to a profile so it is picked automatically next time.</string>
+    <string name="vin_link_to">Link to %1$s</string>
+    <string name="vin_create_profile">Create new profile</string>
+    <string name="not_now">Not now</string>
+    <string name="customize_gauges">Customize gauges</string>
+    <string name="fuel_level_not_reported">Not reported by this car. Low-fuel alert unavailable.</string>
+    <string name="link_recovering">The car stopped answering. Reconnecting to it…</string>
+    <string name="link_lost_running_title">Lost contact with the car</string>
+    <string name="link_lost_running">The adapter still answers, but the car does not, and the engine seems to be running. Reconnecting automatically (attempt %1$d). Your trip is kept.</string>
+    <string name="link_unplug_hint">If this keeps happening, unplug the adapter for 5 seconds and plug it back in.</string>
+    <string name="link_engine_off">Engine off. Waiting for the car to start.</string>
+    <string name="voltage_adapter_reading">Adapter reading, often lower than the battery</string>
+</resources>

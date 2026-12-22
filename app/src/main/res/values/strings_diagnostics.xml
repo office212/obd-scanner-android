@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="diag_title">Diagnose</string>
+    <string name="tab_codes">Codes</string>
+    <string name="tab_readiness">Emissions</string>
+    <string name="tab_health">Health</string>
+    <string name="tab_history">History</string>
+    <string name="scan_codes">Scan for codes</string>
+    <string name="scanning">Reading the car…</string>
+    <string name="scan_first">Scan to read trouble codes. Reading is safe and changes nothing in the car.</string>
+    <string name="last_scan">Last scan: %1$s</string>
+    <string name="no_codes">No trouble codes stored. 👍</string>
+    <string name="codes_stored">Stored codes (check engine light)</string>
+    <string name="codes_pending">Pending codes (seen once, not confirmed yet)</string>
+    <string name="codes_permanent">Permanent codes (clear themselves after the car re-tests the fault)</string>
+    <string name="codes_read_failed">The car did not answer this request; the list may be incomplete.</string>
+    <string name="mil_on">Check engine light is ON</string>
+    <string name="mil_off">Check engine light is off</string>
+    <string name="ecu_label">Module %1$s</string>
+
+    <string name="severity_low">Low urgency</string>
+    <string name="severity_medium">Medium urgency</string>
+    <string name="severity_high">High urgency</string>
+    <string name="severity_critical">Critical</string>
+    <string name="severity_unknown">Urgency unknown</string>
+    <string name="drive_safe">OK to keep driving, fix soon</string>
+    <string name="drive_caution">Drive gently, get it checked soon</string>
+    <string name="drive_stop">Stop driving, risk of damage</string>
+    <string name="drive_unknown">Have it checked</string>
+    <string name="common_causes">Common causes</string>
+    <string name="what_to_do">What to do</string>
+    <string name="source_generic_title">Generic SAE title (English only). No plain-language description bundled for this code yet.</string>
+    <string name="source_category_only">Generic code. Only its system is known: %1$s.</string>
+    <string name="source_manufacturer">Manufacturer-specific code. Its meaning depends on your car\'s make, and this app does not guess. Look it up in the service manual or ask a dealer. System: %1$s.</string>
+
+    <string name="cat_fuel_air">fuel and air metering</string>
+    <string name="cat_injector">fuel injector circuits</string>
+    <string name="cat_ignition">ignition system or misfire</string>
+    <string name="cat_emissions">emission controls</string>
+    <string name="cat_speed_idle">vehicle speed, idle control and inputs</string>
+    <string name="cat_computer">engine computer and output circuits</string>
+    <string name="cat_transmission">transmission</string>
+    <string name="cat_hybrid">hybrid propulsion</string>
+    <string name="cat_network">module communication (network)</string>
+    <string name="cat_body">body</string>
+    <string name="cat_chassis">chassis (brakes, steering, suspension)</string>
+    <string name="cat_unknown">unknown</string>
+
+    <string name="freeze_frame">Freeze frame</string>
+    <string name="freeze_frame_hint">Snapshot the engine computer saved when %1$s was set.</string>
+    <string name="ff_fuel_status">Fuel system</string>
+
+    <string name="clear_codes">Clear codes</string>
+    <string name="clear_title">Clear trouble codes?</string>
+    <string name="clear_body">This is a write to the car (OBD Mode 04). It will:\n\n• Turn the check engine light off, but the fault is not fixed. If it is still there, the light will come back.\n• Erase the stored and pending codes and the freeze frame.\n• Reset ALL emissions readiness monitors to \"not ready\". The car will fail an inspection until you drive enough to complete them again, which can take days.\n\nBefore clearing, the app reads and saves the codes, freeze frame and readiness to History, and logs the write.</string>
+    <string name="clear_confirm_check">I understand. The light goes off and the readiness monitors reset.</string>
+    <string name="clear_now">Save and clear</string>
+    <string name="clearing">Saving codes, then clearing…</string>
+    <string name="clear_done">Codes cleared. A copy was saved to History.</string>
+    <string name="clear_failed">The car did not confirm the clear: %1$s</string>
+    <string name="clear_ignition_hint">Ignition ON, engine OFF works best for clearing codes.</string>
+
+    <!-- Readiness -->
+    <string name="readiness_title">Emissions readiness</string>
+    <string name="read_readiness">Read readiness</string>
+    <string name="monitor_complete">Ready</string>
+    <string name="monitor_incomplete">Not ready</string>
+    <string name="monitor_not_supported">Not on this car</string>
+    <string name="monitor_continuous">Always tested</string>
+    <string name="this_drive_cycle">This drive</string>
+    <string name="ny_outlook">New York inspection outlook</string>
+    <string name="ny_ready">Likely to pass the readiness check: %1$d not ready, up to %2$d allowed for this model year.</string>
+    <string name="ny_not_ready">Not ready for inspection: %1$d monitors not ready, only %2$d allowed for this model year. Keep driving normally; see the tips below.</string>
+    <string name="ny_mil">The check engine light is on, so the OBD inspection fails regardless of readiness.</string>
+    <string name="ny_year_assumed">Model year unknown: assuming the 2001+ rule (1 allowed). Set the year in the vehicle profile.</string>
+    <string name="ny_disclaimer">Guidance only, based on the NYS rule: 1996 to 2000 may have 2 monitors not ready, 2001 and newer 1. The inspection station decides.</string>
+    <string name="how_to_complete">How to complete it</string>
+    <string name="drive_cycle_general">Most monitors need a cold start (car parked overnight), fuel between 1/4 and 3/4, and a mix of steady driving. One or two normal days of mixed city and highway driving often completes them.</string>
+
+    <string name="mon_MISFIRE">Misfire</string>
+    <string name="mon_FUEL_SYSTEM">Fuel system</string>
+    <string name="mon_COMPONENTS">Components</string>
+    <string name="mon_CATALYST">Catalyst</string>
+    <string name="mon_HEATED_CATALYST">Heated catalyst</string>
+    <string name="mon_EVAP">Evaporative system (EVAP)</string>
+    <string name="mon_SECONDARY_AIR">Secondary air</string>
+    <string name="mon_GPF_OR_AC">Particulate filter / A/C</string>
+    <string name="mon_O2_SENSOR">Oxygen sensor</string>
+    <string name="mon_O2_HEATER">Oxygen sensor heater</string>
+    <string name="mon_EGR_VVT">EGR / VVT</string>
+    <string name="mon_NMHC_CATALYST">NMHC catalyst</string>
+    <string name="mon_NOX_SCR">NOx / SCR</string>
+    <string name="mon_BOOST_PRESSURE">Boost pressure</string>
+    <string name="mon_EXHAUST_GAS_SENSOR">Exhaust gas sensor</string>
+    <string name="mon_PM_FILTER">Particulate filter</string>
+
+    <string name="tip_CATALYST">Drive 10 minutes or more at steady 25 to 45 mph (40 to 70 km/h) with gentle speed changes, after the engine is fully warm.</string>
+    <string name="tip_EVAP">Often the slowest. Usually needs the car parked 8 hours or more, fuel between 1/4 and 3/4, a mild outside temperature, then about 10 minutes of steady 45 to 65 mph (70 to 100 km/h) cruising early in the drive. Make sure the gas cap clicks.</string>
+    <string name="tip_O2_SENSOR">Steady cruising at 45 to 65 mph (70 to 100 km/h) for about 5 minutes without cruise control, after warm-up.</string>
+    <string name="tip_O2_HEATER">Usually completes after a cold start and a few minutes of idling or driving, then switching off.</string>
+    <string name="tip_EGR_VVT">From a stop, accelerate moderately to 45 mph (70 km/h), cruise a minute, then coast down. Repeat a few times.</string>
+    <string name="tip_SECONDARY_AIR">Needs a true cold start: car parked several hours, then start and idle briefly before driving.</string>
+    <string name="tip_HEATED_CATALYST">Similar to the catalyst monitor: steady moderate driving after a cold start.</string>
+    <string name="tip_generic">No generic tip for this monitor. Normal mixed driving over a few days usually completes it; your service manual has the exact drive cycle.</string>
+
+    <!-- Health / fuel thieves -->
+    <string name="health_title">Hidden fuel thieves</string>
+    <string name="health_disclaimer">These are observations from live data, with the numbers behind them. They are hints for a mechanic, not a diagnosis.</string>
+    <string name="health_none_live">Nothing unusual so far in this drive. Checks need enough warm driving before they say anything.</string>
+    <string name="health_history">Earlier observations</string>
+    <string name="health_not_connected">Connect and drive to run the checks. Earlier results appear below.</string>
+    <string name="confidence_low">Weak hint</string>
+    <string name="confidence_medium">Worth checking</string>
+    <string name="obs_THERMOSTAT_MAY_STAY_OPEN">Engine cools down while cruising</string>
+    <string name="obs_THERMOSTAT_MAY_STAY_OPEN_body">Coolant reached %1$s but fell to %2$s during highway driving. A thermostat that stays partly open does this; a cold engine runs richer and wastes fuel.</string>
+    <string name="obs_NOT_REACHING_OPERATING_TEMP">Engine never got fully warm</string>
+    <string name="obs_NOT_REACHING_OPERATING_TEMP_body">After %1$s minutes of running, coolant peaked at %2$s. Most engines reach about 190 to 220°F (88 to 105°C). Possible causes: thermostat stuck open, faulty temperature sensor, or very cold weather.</string>
+    <string name="obs_LAZY_O2_SENSOR">Oxygen sensor seems slow</string>
+    <string name="obs_LAZY_O2_SENSOR_body">The upstream oxygen sensor switched about %1$s times per second with a %2$s V swing during steady cruising (healthy sensors are usually faster with a wider swing). An aging sensor can hurt fuel economy. Our sampling rate is limited, so treat this as a weak hint.</string>
+    <string name="obs_FUEL_TRIM_LEAN">Engine is adding extra fuel</string>
+    <string name="obs_FUEL_TRIM_LEAN_body">Total fuel trim averages %1$s at idle and %2$s while cruising. Above about +10%% usually means unmetered air or weak fuel delivery: vacuum leak, dirty MAF sensor, clogged filter or weak pump.</string>
+    <string name="obs_FUEL_TRIM_LEAN_AT_IDLE">Lean at idle, normal at speed</string>
+    <string name="obs_FUEL_TRIM_LEAN_AT_IDLE_body">Total fuel trim is %1$s at idle but %2$s while cruising. This pattern often points to a vacuum leak (cracked hose, intake gasket, PCV).</string>
+    <string name="obs_FUEL_TRIM_RICH">Engine is taking away fuel</string>
+    <string name="obs_FUEL_TRIM_RICH_body">Total fuel trim averages %1$s at idle and %2$s while cruising. Strongly negative trims can mean a leaking injector, high fuel pressure, or a sensor reading wrong, and they cost fuel.</string>
+    <string name="guardian_now">Engine guardian</string>
+    <string name="guardian_all_good">No engine alerts right now.</string>
+
+    <!-- History -->
+    <string name="history_scans">Saved scans</string>
+    <string name="history_writes">Write log (every change made to the car)</string>
+    <string name="history_none">Nothing saved yet.</string>
+    <string name="snapshot_before_clear">Saved before clearing</string>
+    <string name="snapshot_scan">Scan</string>
+    <string name="write_ok">confirmed</string>
+    <string name="write_failed">not confirmed</string>
+
+    <string name="pid_stft_b1">Short-term fuel trim (bank 1)</string>
+    <string name="pid_ltft_b1">Long-term fuel trim (bank 1)</string>
+    <string name="pid_stft_b2">Short-term fuel trim (bank 2)</string>
+    <string name="pid_ltft_b2">Long-term fuel trim (bank 2)</string>
+    <string name="pid_maf">Airflow (MAF)</string>
+    <string name="write_desc_clear">Cleared trouble codes (Mode 04). Codes before: %1$s</string>
+    <string name="write_desc_terminal">Expert terminal command, confirmed by you</string>
+    <string name="diag_error">Could not read the car (%1$s). Try again.</string>
+    <string name="obs_FUEL_TRIM_LEAN_mild_body">Total fuel trim averages %1$s at idle and %2$s while cruising: the engine adds a little more fuel than its base calculation. That is just above the usual ±10%% band. It is not a fault by itself and many healthy engines sit there. Worth watching: if it climbs past about +15%% or a lean code appears, have intake air leaks and the air and fuel sensors checked.</string>
+    <string name="obs_FUEL_TRIM_RICH_mild_body">Total fuel trim averages %1$s at idle and %2$s while cruising: the engine takes away a little fuel. That is just beyond the usual ±10%% band and not a fault by itself. Worth watching: if it goes past about −15%% or a rich code appears, have the injectors, fuel pressure and sensors checked.</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="trips_title">נסיעות</string>
+    <string name="day">יום</string>
+    <string name="week">שבוע</string>
+    <string name="previous">הקודם</string>
+    <string name="next">הבא</string>
+    <string name="no_trips_day">לא הוקלטו נסיעות ביום הזה.</string>
+    <string name="no_trips_week">לא הוקלטו נסיעות השבוע.</string>
+    <string name="trip">נסיעה</string>
+    <string name="idle_stop">עצירה בסרק</string>
+    <string name="stationary_run">המנוע פעל בלי נסיעה</string>
+    <string name="engine_off_after">המנוע כובה</string>
+    <string name="short_stops_count">%1$d עצירות קצרות (רמזורים, תנועה)</string>
+    <string name="trip_detail">פרטי הנסיעה</string>
+    <string name="distance">מרחק</string>
+    <string name="duration">משך</string>
+    <string name="avg_speed">מהירות ממוצעת</string>
+    <string name="max_speed">מהירות מרבית</string>
+    <string name="driving_fuel">דלק בנהיגה</string>
+    <string name="short_stops">עצירות קצרות</string>
+    <string name="short_stops_value">%1$d · %2$s · %3$s</string>
+    <string name="idle_before">סרק לפני</string>
+    <string name="idle_after">סרק אחרי</string>
+    <string name="cost">עלות</string>
+    <string name="score">ציון</string>
+    <string name="harsh_events">האצות / בלימות חדות</string>
+    <string name="fuel_method">שיטת מדידת הדלק</string>
+    <string name="trip_ended_by">הסתיימה בגלל</string>
+    <string name="end_long_stop">עצירה ארוכה</string>
+    <string name="end_engine_off">כיבוי מנוע</string>
+    <string name="end_data_gap">הפסקה בחיבור</string>
+    <string name="end_session">ניתוק</string>
+    <string name="route">מסלול</string>
+    <string name="no_route">אין מסלול GPS לנסיעה הזו (הרשאת המיקום כבויה, או שלא נקלט מיקום).</string>
+    <string name="route_legend">ירוק התחלה · אדום סיום · כתום עצירות בסרק</string>
+    <string name="delete_trip">מחיקת נסיעה</string>
+    <string name="week_driving_vs_idle">דלק ליום: נהיגה מול סרק</string>
+    <string name="export_trips_title">ייצוא נסיעות</string>
+    <string name="none">אין</string>
+    <string name="data_gaps">ללא נתונים</string>
+    <string name="data_gaps_value">%1$d ניתוקים, %2$s (לא נכללים במרחק ובדלק)</string>
+    <string name="data_gap_short">כולל %1$s ללא נתונים</string>
+</resources>

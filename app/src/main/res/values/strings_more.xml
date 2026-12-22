@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="more_title">More</string>
+    <string name="settings_title">Settings</string>
+    <string name="about_title">About, privacy and sources</string>
+    <string name="performance_title">Performance</string>
+    <string name="hud_title">HUD mode</string>
+    <string name="terminal_title">Expert terminal</string>
+    <string name="connection_title">Connection diagnostics</string>
+    <string name="more_vehicles_sub">Profiles, odometer, maintenance, export</string>
+    <string name="more_connection_sub">Every step of the connection, shareable log</string>
+    <string name="more_performance_sub">0–60 timer, G meter, horsepower, shift light</string>
+    <string name="more_hud_sub">Mirrored speed for the windshield</string>
+    <string name="more_terminal_sub">Raw ELM327 commands, for experts</string>
+
+    <!-- Settings -->
+    <string name="set_language">Language</string>
+    <string name="lang_system">Phone default</string>
+    <string name="lang_en">English</string>
+    <string name="lang_he">עברית (Hebrew)</string>
+    <string name="set_units">Units</string>
+    <string name="units_imperial">Imperial (mph, gal, °F)</string>
+    <string name="units_metric">Metric (km/h, L, °C)</string>
+    <string name="set_currency">Currency symbol</string>
+    <string name="set_adapter">Adapter</string>
+    <string name="set_host">Adapter IP address</string>
+    <string name="set_port">Port</string>
+    <string name="set_try_known">If it fails, try other common ELM327 WiFi addresses</string>
+    <string name="set_reset_adapter">Reset to iCar2 defaults (192.168.0.10:35000)</string>
+    <string name="set_simulator">Simulator mode</string>
+    <string name="set_simulator_sub">Use a built-in simulated car instead of the adapter. All data is clearly labelled and kept in a separate profile.</string>
+    <string name="set_sim_speed">Simulation speed</string>
+    <string name="set_auto_connect">Connect automatically when the app opens</string>
+    <string name="set_screen_on">Keep screen on while connected</string>
+    <string name="set_idle_alert">Idle alert after (seconds)</string>
+    <string name="set_shift_rpm">Shift light RPM</string>
+    <string name="set_gauges">Dashboard gauges</string>
+    <string name="set_gauges_sub">Tap to show or hide, arrows to reorder.</string>
+    <string name="move_up">Move up</string>
+    <string name="move_down">Move down</string>
+    <string name="set_privacy">Privacy</string>
+    <string name="privacy_text">No ads, no accounts, no analytics, no cloud. Everything stays on this phone. Data leaves the phone only when you export or share it yourself. The app only talks to the adapter on its local WiFi.</string>
+
+    <!-- Connection diagnostics -->
+    <string name="conn_steps">Connection steps</string>
+    <string name="conn_no_steps">No connection attempt yet. Tap Connect.</string>
+    <string name="conn_adapter">Adapter</string>
+    <string name="conn_adapter_reset">Answer to ATZ</string>
+    <string name="conn_protocol">Protocol</string>
+    <string name="conn_supported_pids">Supported PIDs</string>
+    <string name="conn_battery">Battery (adapter)</string>
+    <string name="conn_endpoint">Endpoint</string>
+    <string name="conn_retry">Retry now</string>
+    <string name="conn_log">Adapter log</string>
+    <string name="conn_share_log">Share log</string>
+    <string name="conn_log_empty">Log is empty.</string>
+    <string name="conn_tips_title">iCar2 WiFi tips</string>
+    <string name="conn_tips">1. Plug the adapter in and turn the ignition ON (engine running is fine).\n2. In Android WiFi settings join V-LINK (or WiFiOBD). If Android says \"No internet\", do NOT choose to stay connected: that makes V-LINK the phone\'s main network and cuts your internet. Just dismiss it.\n3. If you chose \"stay connected\" before: Forget V-LINK in WiFi settings and join it again.\n4. Default address is 192.168.0.10, port 35000.\n5. Close other OBD apps: the adapter accepts one connection at a time.</string>
+    <string name="conn_waiting_retry">Waiting to retry: %1$s</string>
+
+    <!-- Terminal -->
+    <string name="terminal_warning_title">Before you use the terminal</string>
+    <string name="terminal_warning">The terminal sends whatever you type straight to the adapter and the car.\n\n• Reading (for example 0100, 010C, ATRV, ATI) is safe.\n• Some commands WRITE to the car: clear codes (04), output control (08), and manufacturer services (such as 14, 2E, 2F, 31, 3B). They can change settings or turn things on. The app asks again before sending those and records them in the write log.\n• Wrong adapter settings (ATH1, ATS1, ATE1) confuse live data; the app restores them when you leave.\n\nThis is a diagnostic tool. It cannot reprogram the engine, and nothing here will improve fuel economy.</string>
+    <string name="terminal_accept">I understand, open the terminal</string>
+    <string name="terminal_hint">Command, e.g. ATRV or 010C</string>
+    <string name="send">Send</string>
+    <string name="terminal_write_title">This command writes to the car</string>
+    <string name="terminal_write_body">\"%1$s\" uses a service that can change the car\'s state. Only send it if you know exactly what it does on this car. It will be recorded in the write log.</string>
+    <string name="terminal_send_anyway">Send and log</string>
+
+    <!-- Performance -->
+    <string name="perf_disclaimer">For closed roads or tracks only. Numbers are estimates from OBD speed (updated a few times per second) and your phone sensors.</string>
+    <string name="zero_sixty">0–60 mph</string>
+    <string name="zero_hundred">0–100 km/h</string>
+    <string name="timer_wait_stop">Come to a full stop to arm the timer.</string>
+    <string name="timer_ready">Ready. The timer starts when you move.</string>
+    <string name="timer_running">Running…</string>
+    <string name="timer_done">Result (±0.3 s)</string>
+    <string name="reset">Reset</string>
+    <string name="g_meter">G meter (phone)</string>
+    <string name="g_meter_hint">Mount the phone upright facing you, then tap Zero while stopped on level ground.</string>
+    <string name="zero">Zero</string>
+    <string name="peak">Peak</string>
+    <string name="horsepower">Estimated power at the wheels</string>
+    <string name="horsepower_need_weight">Set the vehicle weight in its profile to estimate power.</string>
+    <string name="horsepower_hint">From acceleration × weight plus drag and rolling estimates. Rough, and lower than the brochure figure (drivetrain losses).</string>
+    <string name="shift_light">Shift light</string>
+    <string name="shift_now">SHIFT</string>
+
+    <!-- HUD -->
+    <string name="hud_mirror">Mirror for windshield</string>
+    <string name="hud_exit">Exit HUD</string>
+    <string name="hud_mode_off">off</string>
+    <string name="hud_mode_h">left–right</string>
+    <string name="hud_mode_v">top–bottom</string>
+
+    <!-- About -->
+    <string name="about_body">A private, offline OBD-II scanner for ELM327 WiFi adapters such as the Vgate iCar2.\n\nRead-only by default. The only built-in write is \"Clear codes\", which always asks first, saves a copy of the codes, and is logged. The app cannot change engine tuning, odometers, immobilizers or emission systems, and does not claim fuel-saving tricks.</string>
+    <string name="about_sources">Code descriptions: our own plain-language texts for common generic codes, plus English titles for other generic codes from OBDex (CC0 public domain). Manufacturer-specific codes are labelled as unknown instead of guessed.</string>
+    <string name="about_dtc_db">Bundled database: %1$d plain-language codes, %2$d generic titles.</string>
+    <string name="version">Version %1$s</string>
+
+    <!-- Connection diagnostics: copy + in-app checklist -->
+    <string name="conn_copy_report">Copy report</string>
+    <string name="conn_copied">Report copied. Paste it into the chat.</string>
+    <string name="chk_title">First connection checklist</string>
+    <string name="chk_show">Show checklist</string>
+    <string name="chk_hide">Hide checklist</string>
+    <string name="chk_ignition">Adapter plugged in, ignition ON (dashboard lights on; push-button cars: press twice without the brake). Engine may run.</string>
+    <string name="chk_wifi">Phone joined the adapter WiFi (V-LINK or WiFiOBD). If Android says it has no internet, do NOT choose to stay connected: just dismiss it. The app reaches the adapter by itself and mobile data keeps your internet.</string>
+    <string name="chk_samsung">Samsung: Wi-Fi › ⋮ › Intelligent Wi-Fi › “Switch to mobile data” is OFF.</string>
+    <string name="chk_other_apps">No other OBD app is connected to the adapter (swipe them away).</string>
+    <string name="chk_sim_off">Simulator mode is off.</string>
+    <string name="chk_sim_on">Simulator mode is ON: the adapter is not used. Turn it off in Settings.</string>
+    <string name="chk_connect">Tap Connect and wait for every step above to turn green (the first search can take 10–20 s).</string>
+    <string name="chk_if_fails">A step stays red? Tap Copy report and paste it into the chat, and screenshot this screen.</string>
+
+    <!-- Connection steps: titles (by step id) -->
+    <string name="step_title_sim">Simulator</string>
+    <string name="step_title_wifi">Adapter WiFi network</string>
+    <string name="step_title_tcp">Open TCP connection %1$s</string>
+    <string name="step_title_lost">Connection</string>
+    <string name="step_title_atz">Reset adapter</string>
+    <string name="step_title_ate0">Echo off</string>
+    <string name="step_title_atl0">Linefeeds off</string>
+    <string name="step_title_ats0">Spaces off</string>
+    <string name="step_title_ath0">Headers off</string>
+    <string name="step_title_atat1">Adaptive timing</string>
+    <string name="step_title_atsp0">Automatic protocol</string>
+    <string name="step_title_atrv">Battery voltage</string>
+    <string name="step_title_search">Connect to the car (protocol search)</string>
+    <string name="step_title_protocol">Protocol found</string>
+    <string name="step_title_pids">Supported PIDs</string>
+    <string name="step_title_vin">Vehicle VIN (Mode 09)</string>
+    <!-- Connection steps: app-generated results -->
+    <string name="step_resp_sim">Built-in simulated car (no adapter used)</string>
+    <string name="step_resp_wifi_off">WiFi is off</string>
+    <string name="step_resp_wifi_none">The phone is not on a WiFi network</string>
+    <string name="step_resp_wifi_bound_ssid">Bound to WiFi “%1$s” (no internet needed)</string>
+    <string name="step_resp_wifi_bound">Bound to the current WiFi (no internet needed)</string>
+    <string name="step_resp_tcp_ok">Connected</string>
+    <string name="step_resp_lost">The connection to the adapter was lost</string>
+    <string name="step_resp_na">Not available</string>
+    <string name="step_resp_no_answer">(no answer)</string>
+    <string name="step_resp_pids">%1$s supported (%2$s used by this app)</string>
+    <string name="step_resp_vin_none">Not available (normal for many cars before 2005)</string>
+    <!-- Connection steps: hints when a step fails -->
+    <string name="step_hint_wifi_off">Turn WiFi on and join the adapter network (V-LINK or WiFiOBD).</string>
+    <string name="step_hint_wifi_none">Open Android WiFi settings and join the adapter network (usually V-LINK or WiFiOBD). If Android says it has no internet, do not choose to stay connected; the app does not need it.</string>
+    <string name="step_hint_tcp_configured">Nothing answered at the configured address. Check that the adapter is plugged in and the phone is on its WiFi.</string>
+    <string name="step_hint_atz_no_answer">The adapter did not answer. Check that the phone is on the adapter WiFi and the adapter LED is on.</string>
+    <string name="step_hint_atrv_low">Adapter reading. Adapters often read lower than the battery; with the engine off this is normal.</string>
+    <string name="step_hint_search_no_answer">The car did not answer. Turn the ignition ON (or start the engine) and try again.</string>
+    <string name="step_hint_search_bus_init">Bus init failed. Turn the ignition off and on, wait 10 seconds, and try again.</string>
+    <string name="step_hint_search_unexpected">Unexpected answer from the adapter (%1$s).</string>
+    <string name="step_duration_ms">%1$d ms</string>
+    <!-- Why the app is waiting to retry -->
+    <string name="wait_vehicle_asleep">The adapter answers but the car does not (ignition off?). Retrying every 5 seconds.</string>
+    <string name="wait_step_failed">Failed at “%1$s”. Retrying automatically.</string>
+    <string name="wait_connection_lost">The connection to the adapter was lost. Reconnecting automatically.</string>
+    <string name="wait_error">Unexpected error. Retrying automatically.</string>
+    <!-- OBD protocols -->
+    <string name="proto_AUTO">Automatic</string>
+    <string name="proto_J1850_PWM">SAE J1850 PWM (41.6 kbaud)</string>
+    <string name="proto_J1850_VPW">SAE J1850 VPW (10.4 kbaud)</string>
+    <string name="proto_ISO_9141_2">ISO 9141-2 (5-baud init)</string>
+    <string name="proto_ISO_14230_4_KWP_5BAUD">ISO 14230-4 KWP (5-baud init)</string>
+    <string name="proto_ISO_14230_4_KWP_FAST">ISO 14230-4 KWP (fast init)</string>
+    <string name="proto_ISO_15765_4_CAN_11_500">ISO 15765-4 CAN (11-bit, 500 kbaud)</string>
+    <string name="proto_ISO_15765_4_CAN_29_500">ISO 15765-4 CAN (29-bit, 500 kbaud)</string>
+    <string name="proto_ISO_15765_4_CAN_11_250">ISO 15765-4 CAN (11-bit, 250 kbaud)</string>
+    <string name="proto_ISO_15765_4_CAN_29_250">ISO 15765-4 CAN (29-bit, 250 kbaud)</string>
+    <string name="proto_SAE_J1939">SAE J1939 CAN (29-bit, 250 kbaud)</string>
+    <string name="proto_USER1_CAN">User1 CAN (11-bit, 125 kbaud)</string>
+    <string name="proto_USER2_CAN">User2 CAN (11-bit, 50 kbaud)</string>
+    <!-- Default names -->
+    <string name="default_vehicle_name">My car</string>
+    <string name="default_sim_vehicle_name">Simulated car</string>
+    <string name="default_sim_vehicle_model">Demo</string>
+    <string name="default_vin_vehicle_name">Car %1$s</string>
+    <string name="unit_kg">kg</string>
+    <string name="unit_lb">lb</string>
+</resources>

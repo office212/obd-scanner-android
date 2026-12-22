@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="diag_title">אבחון</string>
+    <string name="tab_codes">קודים</string>
+    <string name="tab_readiness">פליטות</string>
+    <string name="tab_health">תקינות</string>
+    <string name="tab_history">היסטוריה</string>
+    <string name="scan_codes">סריקת קודים</string>
+    <string name="scanning">קורא מהרכב…</string>
+    <string name="scan_first">סרקו כדי לקרוא קודי תקלה. הקריאה בטוחה ולא משנה דבר ברכב.</string>
+    <string name="last_scan">סריקה אחרונה: %1$s</string>
+    <string name="no_codes">אין קודי תקלה שמורים. 👍</string>
+    <string name="codes_stored">קודים שמורים (נורת בדיקת מנוע)</string>
+    <string name="codes_pending">קודים ממתינים (הופיעו פעם אחת, עדיין לא אושרו)</string>
+    <string name="codes_permanent">קודים קבועים (נמחקים מעצמם אחרי שהרכב בודק מחדש את התקלה)</string>
+    <string name="codes_read_failed">הרכב לא ענה לבקשה הזו; ייתכן שהרשימה חלקית.</string>
+    <string name="mil_on">נורת בדיקת מנוע דולקת</string>
+    <string name="mil_off">נורת בדיקת מנוע כבויה</string>
+    <string name="ecu_label">יחידה %1$s</string>
+
+    <string name="severity_low">דחיפות נמוכה</string>
+    <string name="severity_medium">דחיפות בינונית</string>
+    <string name="severity_high">דחיפות גבוהה</string>
+    <string name="severity_critical">קריטי</string>
+    <string name="severity_unknown">דחיפות לא ידועה</string>
+    <string name="drive_safe">אפשר להמשיך לנסוע, תקנו בקרוב</string>
+    <string name="drive_caution">סעו בעדינות ובדקו בהקדם</string>
+    <string name="drive_stop">הפסיקו לנסוע, יש סכנת נזק</string>
+    <string name="drive_unknown">כדאי לבדוק</string>
+    <string name="common_causes">סיבות נפוצות</string>
+    <string name="what_to_do">מה לעשות</string>
+    <string name="source_generic_title">כותרת SAE כללית (באנגלית בלבד). עדיין אין לקוד הזה תיאור בשפה פשוטה.</string>
+    <string name="source_category_only">קוד כללי. ידועה רק המערכת שלו: %1$s.</string>
+    <string name="source_manufacturer">קוד ייחודי ליצרן. המשמעות שלו תלויה ביצרן הרכב שלכם, והאפליקציה לא מנחשת. חפשו אותו בספר השירות או שאלו את היבואן. מערכת: %1$s.</string>
+
+    <string name="cat_fuel_air">מינון דלק ואוויר</string>
+    <string name="cat_injector">מעגלי מזרקי דלק</string>
+    <string name="cat_ignition">מערכת הצתה או החטאות הצתה</string>
+    <string name="cat_emissions">בקרת פליטות</string>
+    <string name="cat_speed_idle">מהירות רכב, בקרת סרק וכניסות</string>
+    <string name="cat_computer">מחשב המנוע ומעגלי יציאה</string>
+    <string name="cat_transmission">תיבת הילוכים</string>
+    <string name="cat_hybrid">הנעה היברידית</string>
+    <string name="cat_network">תקשורת בין יחידות (רשת)</string>
+    <string name="cat_body">מרכב</string>
+    <string name="cat_chassis">שלדה (בלמים, היגוי, מתלים)</string>
+    <string name="cat_unknown">לא ידוע</string>
+
+    <string name="freeze_frame">Freeze frame (תמונת מצב)</string>
+    <string name="freeze_frame_hint">תמונת מצב שמחשב המנוע שמר כשהקוד %1$s נרשם.</string>
+    <string name="ff_fuel_status">מערכת הדלק</string>
+
+    <string name="clear_codes">מחיקת קודים</string>
+    <string name="clear_title">למחוק את קודי התקלה?</string>
+    <string name="clear_body">זו פעולת כתיבה לרכב (OBD Mode 04). היא:\n\n• תכבה את נורת בדיקת מנוע, אבל התקלה לא מתוקנת. אם היא עדיין קיימת, הנורה תידלק שוב.\n• תמחק את הקודים השמורים והממתינים ואת תמונת המצב (Freeze frame).\n• תאפס את כל מוניטורי המוכנות של הפליטות למצב \"לא מוכן\". הרכב ייכשל בבדיקה עד שתיסעו מספיק כדי להשלים אותם שוב, וזה עלול לקחת כמה ימים.\n\nלפני המחיקה, האפליקציה קוראת ושומרת בהיסטוריה את הקודים, את תמונת המצב ואת מצב המוכנות, ורושמת את פעולת הכתיבה.</string>
+    <string name="clear_confirm_check">הבנתי. הנורה תכבה ומוניטורי המוכנות יתאפסו.</string>
+    <string name="clear_now">שמירה ומחיקה</string>
+    <string name="clearing">שומר את הקודים ואז מוחק…</string>
+    <string name="clear_done">הקודים נמחקו. עותק נשמר בהיסטוריה.</string>
+    <string name="clear_failed">הרכב לא אישר את המחיקה: %1$s</string>
+    <string name="clear_ignition_hint">למחיקת קודים עדיף שההצתה תהיה פועלת והמנוע כבוי.</string>
+
+    <!-- Readiness -->
+    <string name="readiness_title">מוכנות פליטות</string>
+    <string name="read_readiness">קריאת מוכנות</string>
+    <string name="monitor_complete">מוכן</string>
+    <string name="monitor_incomplete">לא מוכן</string>
+    <string name="monitor_not_supported">לא קיים ברכב הזה</string>
+    <string name="monitor_continuous">נבדק תמיד</string>
+    <string name="this_drive_cycle">הנסיעה הזו</string>
+    <string name="ny_outlook">תחזית לבדיקה במדינת ניו יורק</string>
+    <string name="ny_ready">צפוי לעבור את בדיקת המוכנות: %1$d לא מוכנים, מותרים עד %2$d לשנת הדגם הזו.</string>
+    <string name="ny_not_ready">לא מוכן לבדיקה: %1$d מוניטורים לא מוכנים, ומותרים רק %2$d לשנת הדגם הזו. המשיכו לנסוע כרגיל; ראו את הטיפים למטה.</string>
+    <string name="ny_mil">נורת בדיקת מנוע דולקת, ולכן בדיקת ה-OBD תיכשל בלי קשר למוכנות.</string>
+    <string name="ny_year_assumed">שנת הדגם לא ידועה: מניחים את הכלל של 2001 ואילך (מותר 1). הגדירו את השנה בפרופיל הרכב.</string>
+    <string name="ny_disclaimer">להכוונה בלבד, לפי הכלל של מדינת ניו יורק: בדגמי 1996 עד 2000 מותרים 2 מוניטורים לא מוכנים, ב-2001 ואילך 1. ההחלטה בידי תחנת הבדיקה.</string>
+    <string name="how_to_complete">איך להשלים</string>
+    <string name="drive_cycle_general">רוב המוניטורים דורשים התנעה קרה (רכב שחנה כל הלילה), דלק בין 1/4 ל-3/4 מכל, ושילוב של נהיגה יציבה. יום או יומיים רגילים של נהיגה משולבת בעיר ובכביש מהיר משלימים אותם לרוב.</string>
+
+    <string name="mon_MISFIRE">החטאות הצתה</string>
+    <string name="mon_FUEL_SYSTEM">מערכת דלק</string>
+    <string name="mon_COMPONENTS">רכיבים</string>
+    <string name="mon_CATALYST">ממיר קטליטי</string>
+    <string name="mon_HEATED_CATALYST">ממיר קטליטי מחומם</string>
+    <string name="mon_EVAP">מערכת אדי דלק (EVAP)</string>
+    <string name="mon_SECONDARY_AIR">אוויר משני</string>
+    <string name="mon_GPF_OR_AC">מסנן חלקיקים / מיזוג אוויר</string>
+    <string name="mon_O2_SENSOR">חיישן חמצן</string>
+    <string name="mon_O2_HEATER">גוף חימום של חיישן חמצן</string>
+    <string name="mon_EGR_VVT">EGR / VVT</string>
+    <string name="mon_NMHC_CATALYST">ממיר קטליטי NMHC</string>
+    <string name="mon_NOX_SCR">NOx / SCR</string>
+    <string name="mon_BOOST_PRESSURE">לחץ טורבו</string>
+    <string name="mon_EXHAUST_GAS_SENSOR">חיישן גזי פליטה</string>
+    <string name="mon_PM_FILTER">מסנן חלקיקים</string>
+
+    <string name="tip_CATALYST">סעו 10 דקות או יותר במהירות קבועה של 40 עד 70 km/h (25 עד 45 mph) עם שינויי מהירות עדינים, אחרי שהמנוע התחמם לגמרי.</string>
+    <string name="tip_EVAP">לרוב האיטי ביותר. בדרך כלל צריך שהרכב יחנה 8 שעות או יותר, דלק בין 1/4 ל-3/4 מכל, טמפרטורה מתונה בחוץ, ואז כ-10 דקות של שיוט יציב ב-70 עד 100 km/h (45 עד 65 mph) בתחילת הנסיעה. ודאו שמכסה הדלק נסגר עד הקליק.</string>
+    <string name="tip_O2_SENSOR">שיוט יציב ב-70 עד 100 km/h (45 עד 65 mph) במשך כ-5 דקות בלי בקרת שיוט, אחרי שהמנוע התחמם.</string>
+    <string name="tip_O2_HEATER">בדרך כלל מושלם אחרי התנעה קרה וכמה דקות של סרק או נסיעה, ואז כיבוי המנוע.</string>
+    <string name="tip_EGR_VVT">מעצירה, האיצו בצורה מתונה עד 70 km/h (45 mph), שייטו דקה, ואז גלשו בלי גז עד האטה. חזרו על זה כמה פעמים.</string>
+    <string name="tip_SECONDARY_AIR">דורש התנעה קרה אמיתית: הרכב חונה כמה שעות, ואז התניעו והשאירו בסרק לזמן קצר לפני הנסיעה.</string>
+    <string name="tip_HEATED_CATALYST">בדומה למוניטור הממיר הקטליטי: נהיגה יציבה ומתונה אחרי התנעה קרה.</string>
+    <string name="tip_generic">אין טיפ כללי למוניטור הזה. נהיגה משולבת רגילה במשך כמה ימים בדרך כלל משלימה אותו; מחזור הנסיעה המדויק מופיע בספר השירות.</string>
+
+    <!-- Health / fuel thieves -->
+    <string name="health_title">גנבי דלק נסתרים</string>
+    <string name="health_disclaimer">אלה תצפיות מנתונים בזמן אמת, יחד עם המספרים שמאחוריהן. הן רמזים למכונאי, לא אבחנה.</string>
+    <string name="health_none_live">שום דבר חריג עד עכשיו בנסיעה הזו. הבדיקות צריכות מספיק נהיגה עם מנוע חם לפני שהן מסיקות משהו.</string>
+    <string name="health_history">תצפיות קודמות</string>
+    <string name="health_not_connected">התחברו וסעו כדי להריץ את הבדיקות. תוצאות קודמות מופיעות למטה.</string>
+    <string name="confidence_low">רמז חלש</string>
+    <string name="confidence_medium">שווה בדיקה</string>
+    <string name="obs_THERMOSTAT_MAY_STAY_OPEN">המנוע מתקרר בזמן שיוט</string>
+    <string name="obs_THERMOSTAT_MAY_STAY_OPEN_body">נוזל הקירור הגיע ל-%1$s אבל ירד ל-%2$s בנסיעה בכביש מהיר. תרמוסטט שנשאר פתוח חלקית גורם לזה; מנוע קר עובד עם תערובת עשירה ומבזבז דלק.</string>
+    <string name="obs_NOT_REACHING_OPERATING_TEMP">המנוע אף פעם לא התחמם לגמרי</string>
+    <string name="obs_NOT_REACHING_OPERATING_TEMP_body">אחרי %1$s דקות פעולה, נוזל הקירור הגיע לשיא של %2$s. רוב המנועים מגיעים לכ-88 עד 105°C (190 עד 220°F). סיבות אפשריות: תרמוסטט תקוע במצב פתוח, חיישן טמפרטורה תקול, או מזג אוויר קר מאוד.</string>
+    <string name="obs_LAZY_O2_SENSOR">חיישן החמצן נראה איטי</string>
+    <string name="obs_LAZY_O2_SENSOR_body">חיישן החמצן הקדמי (לפני הממיר) התחלף בערך %1$s פעמים בשנייה בטווח של %2$s V בזמן שיוט יציב (חיישנים תקינים בדרך כלל מהירים יותר ובטווח רחב יותר). חיישן מזדקן עלול לפגוע בצריכת הדלק. קצב הדגימה שלנו מוגבל, אז התייחסו לזה כרמז חלש.</string>
+    <string name="obs_FUEL_TRIM_LEAN">המנוע מוסיף דלק</string>
+    <string name="obs_FUEL_TRIM_LEAN_body">תיקון הדלק הכולל (fuel trim) הוא בממוצע %1$s בסרק ו-%2$s בשיוט. מעל כ-+10%% בדרך כלל מעיד על אוויר לא מדוד או על אספקת דלק חלשה: דליפת ואקום, חיישן MAF מלוכלך, מסנן סתום או משאבה חלשה.</string>
+    <string name="obs_FUEL_TRIM_LEAN_AT_IDLE">תערובת דלה בסרק, תקינה בנסיעה</string>
+    <string name="obs_FUEL_TRIM_LEAN_AT_IDLE_body">תיקון הדלק הכולל הוא %1$s בסרק אבל %2$s בשיוט. הדפוס הזה מצביע לרוב על דליפת ואקום (צינור סדוק, אטם סעפת יניקה, PCV).</string>
+    <string name="obs_FUEL_TRIM_RICH">המנוע מפחית דלק</string>
+    <string name="obs_FUEL_TRIM_RICH_body">תיקון הדלק הכולל הוא בממוצע %1$s בסרק ו-%2$s בשיוט. תיקונים שליליים מאוד יכולים להעיד על מזרק דולף, לחץ דלק גבוה או חיישן שמודד לא נכון, והם עולים בדלק.</string>
+    <string name="guardian_now">שומר המנוע</string>
+    <string name="guardian_all_good">אין כרגע התראות מנוע.</string>
+
+    <!-- History -->
+    <string name="history_scans">סריקות שמורות</string>
+    <string name="history_writes">יומן כתיבות (כל שינוי שבוצע ברכב)</string>
+    <string name="history_none">עדיין לא נשמר כלום.</string>
+    <string name="snapshot_before_clear">נשמר לפני מחיקה</string>
+    <string name="snapshot_scan">סריקה</string>
+    <string name="write_ok">אושר</string>
+    <string name="write_failed">לא אושר</string>
+
+    <string name="pid_stft_b1">תיקון דלק קצר טווח (בנק 1)</string>
+    <string name="pid_ltft_b1">תיקון דלק ארוך טווח (בנק 1)</string>
+    <string name="pid_stft_b2">תיקון דלק קצר טווח (בנק 2)</string>
+    <string name="pid_ltft_b2">תיקון דלק ארוך טווח (בנק 2)</string>
+    <string name="pid_maf">זרימת אוויר (MAF)</string>
+    <string name="write_desc_clear">נוקו קודי תקלה (Mode 04). הקודים לפני הניקוי: %1$s</string>
+    <string name="write_desc_terminal">פקודה מהמסוף המתקדם, באישורכם</string>
+    <string name="diag_error">לא הצלחנו לקרוא את הרכב (%1$s). נסו שוב.</string>
+    <string name="obs_FUEL_TRIM_LEAN_mild_body">תיקון הדלק הכולל עומד בממוצע על %1$s בסרק ועל %2$s בשיוט: המנוע מוסיף מעט יותר דלק מהחישוב הבסיסי שלו. זה מעט מעל הטווח הרגיל של ±10%%. זו לא תקלה בפני עצמה, ומנועים תקינים רבים נמצאים שם. כדאי לעקוב: אם זה עולה מעל כ־+15%% או שמופיע קוד של תערובת דלה, בדקו דליפות אוויר ביניקה ואת חיישני האוויר והדלק.</string>
+    <string name="obs_FUEL_TRIM_RICH_mild_body">תיקון הדלק הכולל עומד בממוצע על %1$s בסרק ועל %2$s בשיוט: המנוע מוריד מעט דלק. זה מעט מחוץ לטווח הרגיל של ±10%% ולא תקלה בפני עצמה. כדאי לעקוב: אם זה יורד מתחת לכ־−15%% או שמופיע קוד של תערובת עשירה, בדקו את המזרקים, לחץ הדלק והחיישנים.</string>
+</resources>

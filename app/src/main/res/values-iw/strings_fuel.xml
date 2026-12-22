@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fuel_title">דלק</string>
+    <string name="add_fillup">הוספת תדלוק</string>
+    <string name="edit_fillup">עריכת תדלוק</string>
+    <string name="fillups">תדלוקים</string>
+    <string name="no_fillups">עדיין אין תדלוקים. רשמו כל מילוי של המכל כדי למדוד צריכה אמיתית ולכייל את האפליקציה.</string>
+    <string name="fillup_date">תאריך</string>
+    <string name="fillup_volume">כמות (%1$s)</string>
+    <string name="fillup_total_price">סה״כ לתשלום (%1$s)</string>
+    <string name="fillup_odometer">מד מרחק (%1$s)</string>
+    <string name="fillup_full">מילוי מלא</string>
+    <string name="fillup_full_hint">אפשר למדוד צריכה רק בין שני תדלוקים מלאים.</string>
+    <string name="fillup_note">הערה</string>
+    <string name="partial">חלקי</string>
+    <string name="price_per_unit">%1$s ל-%2$s</string>
+    <string name="measured_vs_app">נמדד מול הערכת האפליקציה</string>
+    <string name="measured">נמדד</string>
+    <string name="app_estimate">הערכת האפליקציה</string>
+    <string name="not_tracked">לא נמדד</string>
+    <string name="calibration">כיול</string>
+    <string name="calibration_factor">מקדם כיול</string>
+    <string name="calibration_current">מקדם נוכחי: %1$s (%2$s)</string>
+    <string name="calibrated">מכויל</string>
+    <string name="uncalibrated">לא מכויל</string>
+    <string name="calibration_suggest">לפי התדלוקים שלכם, האפליקציה מודדת %1$s. מקדם מוצע: %2$s, על סמך %3$d מכלים לאורך %4$s.</string>
+    <string name="reads_low">%1$s%% פחות מדי</string>
+    <string name="reads_high">%1$s%% יותר מדי</string>
+    <string name="calibration_none">עדיין אין מספיק נתונים. צריך שני תדלוקים מלאים, כשרוב הנהיגה ביניהם הוקלטה באפליקציה (לפחות %1$s).</string>
+    <string name="apply_calibration">החלת ההצעה</string>
+    <string name="set_factor_manually">הגדרת מקדם ידנית</string>
+    <string name="how_fuel_is_estimated">איך מעריכים את צריכת הדלק</string>
+    <string name="fuel_method_explainer">רוב הרכבים לא מדווחים ישירות על צריכת הדלק. האפליקציה מודדת את האוויר שהמנוע שואף (חיישן MAF), מוסיפה את תיקוני הדלק (fuel trim) שמחשב המנוע מפעיל, ומחלקת ביחס האוויר/דלק האידיאלי. ברכבים בלי חיישן MAF משתמשים במקום זאת בלחץ הסעפת, בסל״ד, בטמפרטורת היניקה ובנפח המנוע, וזה פחות מדויק. בזמן בלימת מנוע עם ניתוק דלק, האפליקציה סופרת אפס דלק. בגלל סטיות של חיישנים ותערובות אתנול, ההערכה הגולמית יכולה לסטות ב-5 עד 15%. רישום תדלוקים מלאים מאפשר לאפליקציה למדוד את הסטייה ולתקן אותה.</string>
+    <string name="fuel_price">מחיר דלק</string>
+    <string name="fuel_price_value">%1$s ל-%2$s</string>
+    <string name="set_fuel_price">הגדרת מחיר דלק</string>
+    <string name="no_vehicle">הוסיפו קודם פרופיל רכב.</string>
+    <string name="invalid_number">הזינו מספר</string>
+    <string name="export_fillups_title">ייצוא תדלוקים</string>
+    <string name="fuel_your_car">הרכב הזה: %1$s</string>
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fuel_title">Fuel</string>
+    <string name="add_fillup">Add fill-up</string>
+    <string name="edit_fillup">Edit fill-up</string>
+    <string name="fillups">Fill-ups</string>
+    <string name="no_fillups">No fill-ups yet. Log each time you fill the tank to measure real consumption and calibrate the app.</string>
+    <string name="fillup_date">Date</string>
+    <string name="fillup_volume">Amount (%1$s)</string>
+    <string name="fillup_total_price">Total paid (%1$s)</string>
+    <string name="fillup_odometer">Odometer (%1$s)</string>
+    <string name="fillup_full">Filled to full</string>
+    <string name="fillup_full_hint">Consumption can only be measured between two full fill-ups.</string>
+    <string name="fillup_note">Note</string>
+    <string name="partial">Partial</string>
+    <string name="price_per_unit">%1$s per %2$s</string>
+    <string name="measured_vs_app">Measured vs app estimate</string>
+    <string name="measured">Measured</string>
+    <string name="app_estimate">App estimate</string>
+    <string name="not_tracked">not tracked</string>
+    <string name="calibration">Calibration</string>
+    <string name="calibration_factor">Calibration factor</string>
+    <string name="calibration_current">Current factor: %1$s (%2$s)</string>
+    <string name="calibrated">calibrated</string>
+    <string name="uncalibrated">not calibrated</string>
+    <string name="calibration_suggest">Your fill-ups say the app reads %1$s. Suggested factor: %2$s, based on %3$d tank(s) over %4$s.</string>
+    <string name="reads_low">%1$s%% low</string>
+    <string name="reads_high">%1$s%% high</string>
+    <string name="calibration_none">Not enough data yet. You need two full fill-ups with most of the driving in between recorded by the app (at least %1$s).</string>
+    <string name="apply_calibration">Apply suggestion</string>
+    <string name="set_factor_manually">Set factor manually</string>
+    <string name="how_fuel_is_estimated">How fuel is estimated</string>
+    <string name="fuel_method_explainer">Most cars do not report fuel use directly. The app measures the air the engine breathes (MAF sensor), adds the fuel trims the engine computer applies, and divides by the ideal air/fuel ratio. Cars without a MAF sensor use manifold pressure, RPM, intake temperature and engine size instead, which is less accurate. During engine braking with fuel cut, the app counts zero fuel. Sensor tolerances and ethanol blends mean the raw estimate can be off by 5 to 15%. Logging full fill-ups lets the app measure that error and correct it.</string>
+    <string name="fuel_price">Fuel price</string>
+    <string name="fuel_price_value">%1$s per %2$s</string>
+    <string name="set_fuel_price">Set fuel price</string>
+    <string name="no_vehicle">Add a vehicle profile first.</string>
+    <string name="invalid_number">Enter a number</string>
+    <string name="export_fillups_title">Export fill-ups</string>
+    <string name="fuel_your_car">This car: %1$s</string>
+</resources>
