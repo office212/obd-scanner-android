@@ -101,10 +101,6 @@ tasks.register("printVersion") {
     }
 }
 
-ksp {
-    arg("room.schemaLocation", "$projectDir/schemas")
-}
-
 dependencies {
     implementation(project(":domain"))
     implementation(libs.kotlinx.coroutines.android)

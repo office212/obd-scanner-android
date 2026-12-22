@@ -13,7 +13,7 @@ import androidx.sqlite.db.SupportSQLiteDatabase
         DtcSnapshotEntity::class, WriteLogEntity::class, MaintenanceEntity::class, ObservationEntity::class,
     ],
     version = 2,
-    exportSchema = true,
+    exportSchema = false,
 )
 abstract class AppDatabase : RoomDatabase() {
     abstract fun vehicles(): VehicleDao
