@@ -185,6 +185,6 @@ Do not operate the app while driving. Its results are guidance, not a replacemen
 English titles for generic trouble codes come from [OBDex](https://github.com/foerbsnavi/OBDex) (data under CC0-1.0).
 Libraries used by the app keep their own licenses.
 
-## Copyright
+## License
 
-Copyright (c) 2026 NOETUC. All rights reserved.
+This project is licensed under the MIT License. See [LICENSE](LICENSE).
