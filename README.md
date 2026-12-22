@@ -96,10 +96,55 @@ put the matching properties in a `keystore.properties` file in the project root.
 
 | Environment variable | Property |
 |---|---|
-| `OBD_KEYSTORE_FILE` | `storeFile` |
-| `OBD_KEYSTORE_PASSWORD` | `storePassword` |
-| `OBD_KEY_ALIAS` | `keyAlias` |
-| `OBD_KEY_PASSWORD` | `keyPassword` |
+| `ANDROID_KEYSTORE_FILE` | `storeFile` |
+| `ANDROID_KEYSTORE_PASSWORD` | `storePassword` |
+| `ANDROID_KEY_ALIAS` | `keyAlias` |
+| `ANDROID_KEY_PASSWORD` | `keyPassword` |
+
+## Releases
+
+Signed release APKs built from this repo are published on its
+[Releases page](https://github.com/office212/obd-scanner-android/releases).
+
+Pushing a version tag starts [`release.yml`](.github/workflows/release.yml), which builds the signed APK, verifies it and
+attaches it to a new GitHub Release. To publish a version:
+
+1. Set `versionName` and `versionCode` in [`app/build.gradle.kts`](app/build.gradle.kts). The code is
+   `major * 10000 + minor * 100 + patch`, so `0.2.4` is `204`. Minor and patch numbers go up to 99.
+2. Merge that change into `main`.
+3. Tag the commit and push the tag:
+
+   ```sh
+   git tag -a v0.2.4 -m "What changed in this version"
+   git push origin v0.2.4
+   ```
+
+The message of an annotated tag becomes the release notes. A tag without a message gets a short list of commits instead.
+The workflow stops without publishing if the tag does not match the app version, a secret is missing, or the APK's
+signature is not from the expected key.
+
+### How releases are signed
+
+The signing key is never stored in this repo. The workflow reads it from four GitHub Actions secrets, set under
+**Settings → Secrets and variables → Actions**:
+
+| Secret | Contents |
+|---|---|
+| `ANDROID_KEYSTORE_BASE64` | The keystore file, encoded as Base64 |
+| `ANDROID_KEYSTORE_PASSWORD` | The keystore password |
+| `ANDROID_KEY_ALIAS` | The name of the key in the keystore |
+| `ANDROID_KEY_PASSWORD` | The key password |
+
+The keystore is decoded to a temporary file outside the source tree and deleted when the build ends, even if it fails.
+Every release must use the same key, or Android will refuse to update the installed app.
+
+Release APKs use the package `app.obdscanner`. Builds from the downloads repo and local debug builds use
+`app.obdscanner.debug`, so Android treats a release as a separate app and does not carry over existing data.
+
+### Continuous integration
+
+[`ci.yml`](.github/workflows/ci.yml) runs the unit tests, lint and a debug build on every push and pull request. It uses
+no secrets, so it also works for forks.
 
 ## Project structure
 

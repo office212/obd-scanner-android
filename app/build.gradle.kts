@@ -25,9 +25,10 @@ android {
         applicationId = "app.obdscanner"
         minSdk = 26
         targetSdk = 35
-        // Override with -PappVersionCode=... -PappVersionName=... Local builds fall back to 1 / 0.1.0.
-        versionCode = (project.findProperty("appVersionCode") as String?)?.toInt() ?: 1
-        versionName = (project.findProperty("appVersionName") as String?) ?: "0.1.0"
+        // The release workflow requires the tag to match both: v1.2.3 needs versionName "1.2.3" and
+        // versionCode 1 * 10000 + 2 * 100 + 3 = 10203.
+        versionCode = 204
+        versionName = "0.2.4"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
@@ -39,14 +40,14 @@ android {
 
     // Release signing is optional and never stored in the repository. Without it, debug builds use the key that the
     // Android tools create on each machine, and release builds come out unsigned.
-    val releaseKeystore = signingValue("storeFile", "OBD_KEYSTORE_FILE")
+    val releaseKeystore = signingValue("storeFile", "ANDROID_KEYSTORE_FILE")
     signingConfigs {
         if (releaseKeystore != null) {
             create("release") {
                 storeFile = rootProject.file(releaseKeystore)
-                storePassword = signingValue("storePassword", "OBD_KEYSTORE_PASSWORD")
-                keyAlias = signingValue("keyAlias", "OBD_KEY_ALIAS")
-                keyPassword = signingValue("keyPassword", "OBD_KEY_PASSWORD")
+                storePassword = signingValue("storePassword", "ANDROID_KEYSTORE_PASSWORD")
+                keyAlias = signingValue("keyAlias", "ANDROID_KEY_ALIAS")
+                keyPassword = signingValue("keyPassword", "ANDROID_KEY_PASSWORD")
             }
         }
     }
@@ -88,6 +89,16 @@ android {
 
 kotlin {
     compilerOptions { jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17) }
+}
+
+// Used by the release workflow to compare the app version with the tag.
+tasks.register("printVersion") {
+    val name = android.defaultConfig.versionName
+    val code = android.defaultConfig.versionCode
+    doLast {
+        println("versionName=$name")
+        println("versionCode=$code")
+    }
 }
 
 ksp {
