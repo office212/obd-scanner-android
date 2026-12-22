@@ -7,10 +7,10 @@ No ads, no accounts, no analytics, no cloud. Data stays on the phone unless you 
 
 **Kotlin · Jetpack Compose · Material 3 · Room · Coroutines/Flow · English and Hebrew (RTL) · imperial and metric**
 
-### [Download the latest APK](https://github.com/office212/obd-scanner-releases/releases/latest/download/obd-scanner.apk)
+### [Download the latest APK](https://github.com/office212/obd-scanner-android/releases/latest)
 
-All versions and changes are in the public downloads repo,
-[office212/obd-scanner-releases](https://github.com/office212/obd-scanner-releases). Requires Android 8.0 or newer.
+All versions and changes are published in this repo's releases.
+Requires Android 8.0 or newer.
 
 ## Screenshots
 
