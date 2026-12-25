@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72" width="144" height="144" role="img" aria-label="OBD Scanner app icon: a gauge arc with a needle">
+  <!-- Same shapes and colours as app/src/main/res/drawable/ic_launcher_foreground.xml on launcher_bg. -->
+  <rect x="18" y="18" width="72" height="72" rx="18" fill="#0E1114" stroke="#4FD1A5" stroke-opacity="0.35" stroke-width="1"/>
+  <path d="M32,68 A24,24 0 1,1 76,68" fill="none" stroke="#4FD1A5" stroke-width="6" stroke-linecap="round"/>
+  <path d="M54,60 L68,42" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="54" cy="60" r="5" fill="#FFFFFF"/>
+</svg>
