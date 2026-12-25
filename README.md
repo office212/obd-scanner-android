@@ -6,7 +6,7 @@
 
 ### The OBD-II scanner that separates driving fuel from idling fuel.
 
-For drivers with an ELM327 WiFi adapter who want the check engine light explained in plain language<br>
+For drivers with an ELM327 WiFi adapter who want the check engine light explained in plain language
 and want to see what waiting with the engine running costs them. Offline, with no ads and no account.
 
 [![Latest release](https://img.shields.io/github/v/release/office212/obd-scanner-android?label=release&color=4FD1A5)](https://github.com/office212/obd-scanner-android/releases/latest)
@@ -36,7 +36,7 @@ and want to see what waiting with the engine running costs them. Offline, with n
 סורק OBD-II לאנדרואיד שעובד עם מתאמי ELM327 WiFi, ובראשם Vgate iCar2 WiFi. הוא מציג נתוני מנוע בזמן אמת, מסביר קודי
 תקלה בשפה פשוטה, ומפריד בין הדלק שנשרף בנסיעה לבין הדלק שנשרף בעמידה עם מנוע פועל.
 
-האפליקציה כולה מתורגמת לעברית, מימין לשמאל, עם יחידות מטריות. בלי פרסומות, בלי חשבון ובלי ענן.
+האפליקציה כולה מתורגמת לעברית, מימין לשמאל, ותומכת ביחידות מטריות. בלי פרסומות, בלי חשבון ובלי ענן.
 [להורדת הגרסה האחרונה](https://github.com/office212/obd-scanner-android/releases/latest).
 
 </div>
